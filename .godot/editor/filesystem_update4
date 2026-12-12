@@ -3,3 +3,5 @@ res://keyboard.gd
 res://main.gd
 res://enemy/enemy.gd
 res://gamestate.gd
+res://bullet/bullet.tscn
+res://bullet/bullet.gd

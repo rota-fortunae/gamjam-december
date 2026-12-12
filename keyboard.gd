@@ -3,6 +3,10 @@ extends Node2D
 const TEXTURE_NORMAL := preload("res://assets/keyboard.png")
 const TEXTURE_CLICKED := preload("res://assets/keyboard_clicked.png")
 
+const BULLET = preload("uid://divie1byto7sy")
+
+@onready var BULLETS: Node = $"../Bullets"
+
 @onready var key_nodes: Dictionary = {
 	"TILDE": [$tilde],
 	"1": [$one],
@@ -66,9 +70,18 @@ func _process(_delta: float) -> void:
 			_set_textures(nodes, TEXTURE_CLICKED)
 		if Input.is_action_just_released(action):
 			_set_textures(nodes, TEXTURE_NORMAL)
+			_spawn_bullets(nodes)
 
 
 func _set_textures(nodes: Array, tex: Texture2D) -> void:
 	for node in nodes:
 		node.texture = tex
-const ENEMY = preload("uid://baxlf1h8y60x0")
+
+func _spawn_bullets(nodes: Array) -> void:
+	for node in nodes:
+		spawn_bullet(node.global_position)
+
+func spawn_bullet(key_position: Vector2) -> void:
+	var bullet = BULLET.instantiate()
+	bullet.position = key_position
+	BULLETS.add_child(bullet)

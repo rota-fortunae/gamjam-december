@@ -6,7 +6,6 @@ func _ready() -> void:
 	name = "Enemy" + str(Time.get_ticks_msec())
 	position = Vector2(randi_range(0, 800), -220)
 	GameState.enemies.append(self)
-	print(GameState.enemies)
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _physics_process(delta: float) -> void:

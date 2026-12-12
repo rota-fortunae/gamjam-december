@@ -405,4 +405,6 @@ autostart = true
 [node name="Camera2D" type="Camera2D" parent="." unique_id=2120289010]
 position = Vector2(400, 200)
 
+[node name="Bullets" type="Node" parent="." unique_id=2001844836]
+
 [connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
