@@ -13,11 +13,12 @@ config_version=5
 config/name="gamjam_december"
 run/main_scene="uid://bpglkvxcgxpra"
 config/features=PackedStringArray("4.8", "GL Compatibility")
-config/icon="res://icon.svg"
+config/icon="res://assets/programmer_art/icon.svg"
 
 [autoload]
 
 GameState="*uid://bxqbm14qvvyk5"
+SFX="*uid://d1mff478o3ug3"
 
 [display]
 

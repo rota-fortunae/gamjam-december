@@ -5,3 +5,6 @@ res://enemy/enemy.gd
 res://gamestate.gd
 res://bullet/bullet.tscn
 res://bullet/bullet.gd
+res://globals/sfx/sfx_player.gd
+res://globals/sfx/sfx_player.tscn
+res://background.gdshader
