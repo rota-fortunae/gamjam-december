@@ -27,7 +27,8 @@ extends Node
 # Optionally, append a comment (##) after each id to describe where it is used
 ## List of all sounds. Add a new id here when you add a new sound.
 enum Id {
-	YOUR_ID,
+	KEY_PRESS1,
+	KEY_PRESS2,
 }
 
 const PRINT_DEBUG_MESSAGES: bool = false
@@ -101,9 +102,10 @@ func play_random(ids: Array[Id] = [], loop: bool = false, volume_mod: float = 0.
 	var id: Id = ids[sound]
 	var audio_stream_player: AudioStreamPlayer = SFX.play(id, loop, volume_mod, pitch_mod)
 	var keys: Array[String] = []
-	for i: Id in Id:
+	for i: Id in ids:
 		keys.append(Id.find_key(i))
-	print("Played random sound: ", audio_stream_player, ", chosen from ", keys)
+	if PRINT_DEBUG_MESSAGES:
+		print("Played random sound: ", audio_stream_player, ", chosen from ", keys)
 	return audio_stream_player
 
 #region unpause, pause, clear, play_2d

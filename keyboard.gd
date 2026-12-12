@@ -67,6 +67,7 @@ func _process(_delta: float) -> void:
 	for action: String in key_nodes:
 		var nodes: Array = key_nodes[action]
 		if Input.is_action_just_pressed(action):
+			SFX.play_random([SFX.Id.KEY_PRESS1, SFX.Id.KEY_PRESS2])
 			_set_textures(nodes, TEXTURE_CLICKED)
 		if Input.is_action_just_released(action):
 			_set_textures(nodes, TEXTURE_NORMAL)
