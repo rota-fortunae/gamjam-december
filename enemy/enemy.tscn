@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://baxlf1h8y60x0"]
+
+[ext_resource type="Script" uid="uid://xqrlqhbt4g3u" path="res://enemy/enemy.gd" id="1_2mvqj"]
+[ext_resource type="Texture2D" uid="uid://72v7kh25jchi" path="res://assets/programmer_art/enemy_prog_art.png" id="2_ofsxj"]
+
+[node name="Enemy" type="Node2D" unique_id=1739068408]
+script = ExtResource("1_2mvqj")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1786556506]
+texture = ExtResource("2_ofsxj")

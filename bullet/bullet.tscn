@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://divie1byto7sy"]
+
+[ext_resource type="Texture2D" uid="uid://ldwny10fp8sp" path="res://assets/programmer_art/bullet.png" id="1_k2aps"]
+
+[node name="Bullet" type="Node2D" unique_id=1499692581]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=738957816]
+texture = ExtResource("1_k2aps")

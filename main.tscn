@@ -1,394 +1,408 @@
 [gd_scene format=3 uid="uid://bpglkvxcgxpra"]
 
-[ext_resource type="Script" uid="uid://c6r43mdfcvif6" path="res://main.gd" id="1_0xm2m"]
+[ext_resource type="Script" uid="uid://c0rha7revbh67" path="res://main.gd" id="1_0xm2m"]
 [ext_resource type="Texture2D" uid="uid://c1r25c37t25o" path="res://assets/keyboard.png" id="1_ig7tw"]
+[ext_resource type="Script" uid="uid://c6r43mdfcvif6" path="res://keyboard.gd" id="2_h2yge"]
 
-[node name="keyboard" type="Node2D" unique_id=1538420948]
-position = Vector2(130, 45)
+[node name="Main" type="Node" unique_id=410285954]
 script = ExtResource("1_0xm2m")
 
-[node name="background" type="Sprite2D" parent="." unique_id=808185269]
+[node name="Keyboard" type="Node2D" parent="." unique_id=1538420948]
+position = Vector2(400, 350)
+script = ExtResource("2_h2yge")
+
+[node name="background" type="Sprite2D" parent="Keyboard" unique_id=808185269]
 texture = ExtResource("1_ig7tw")
 
-[node name="tilde" type="Sprite2D" parent="." unique_id=2060656268]
+[node name="tilde" type="Sprite2D" parent="Keyboard" unique_id=2060656268]
 position = Vector2(-120, -35)
 texture = ExtResource("1_ig7tw")
 region_enabled = true
 region_rect = Rect2(2, 4, 18.230621, 16.820698)
 
-[node name="one" type="Sprite2D" parent="." unique_id=1324117076]
+[node name="one" type="Sprite2D" parent="Keyboard" unique_id=1324117076]
 position = Vector2(-102, -35)
 texture = ExtResource("1_ig7tw")
 region_enabled = true
 region_rect = Rect2(21, 4, 16, 17)
 
-[node name="two" type="Sprite2D" parent="." unique_id=778892188]
+[node name="two" type="Sprite2D" parent="Keyboard" unique_id=778892188]
 position = Vector2(-85, -36)
 texture = ExtResource("1_ig7tw")
 region_enabled = true
 region_rect = Rect2(38, 3, 17, 17)
 
-[node name="three" type="Sprite2D" parent="." unique_id=695906247]
+[node name="three" type="Sprite2D" parent="Keyboard" unique_id=695906247]
 position = Vector2(-67, -35)
 texture = ExtResource("1_ig7tw")
 region_enabled = true
 region_rect = Rect2(56, 3, 16, 18)
 
-[node name="four" type="Sprite2D" parent="." unique_id=1591476167]
+[node name="four" type="Sprite2D" parent="Keyboard" unique_id=1591476167]
 position = Vector2(-50, -36)
 texture = ExtResource("1_ig7tw")
 region_enabled = true
 region_rect = Rect2(73, 3, 16, 17)
 
-[node name="five" type="Sprite2D" parent="." unique_id=1140346643]
+[node name="five" type="Sprite2D" parent="Keyboard" unique_id=1140346643]
 position = Vector2(-32, -36)
 texture = ExtResource("1_ig7tw")
 region_enabled = true
 region_rect = Rect2(90, 3, 17, 17)
 
-[node name="six" type="Sprite2D" parent="." unique_id=1474136453]
+[node name="six" type="Sprite2D" parent="Keyboard" unique_id=1474136453]
 position = Vector2(-15, -35)
 texture = ExtResource("1_ig7tw")
 region_enabled = true
 region_rect = Rect2(108, 4, 16, 17)
 
-[node name="seven" type="Sprite2D" parent="." unique_id=611931365]
+[node name="seven" type="Sprite2D" parent="Keyboard" unique_id=611931365]
 position = Vector2(3, -35)
 texture = ExtResource("1_ig7tw")
 region_enabled = true
 region_rect = Rect2(126, 4, 16, 17)
 
-[node name="eight" type="Sprite2D" parent="." unique_id=1718673874]
+[node name="eight" type="Sprite2D" parent="Keyboard" unique_id=1718673874]
 position = Vector2(20, -35)
 texture = ExtResource("1_ig7tw")
 region_enabled = true
 region_rect = Rect2(142, 3, 17, 18)
 
-[node name="nine" type="Sprite2D" parent="." unique_id=854013708]
+[node name="nine" type="Sprite2D" parent="Keyboard" unique_id=854013708]
 position = Vector2(37, -36)
 texture = ExtResource("1_ig7tw")
 region_enabled = true
 region_rect = Rect2(160, 3, 16, 17)
 
-[node name="zero" type="Sprite2D" parent="." unique_id=106039194]
+[node name="zero" type="Sprite2D" parent="Keyboard" unique_id=106039194]
 position = Vector2(55, -36)
 texture = ExtResource("1_ig7tw")
 region_enabled = true
 region_rect = Rect2(177, 2, 17, 18)
 
-[node name="minus" type="Sprite2D" parent="." unique_id=1727665284]
+[node name="minus" type="Sprite2D" parent="Keyboard" unique_id=1727665284]
 position = Vector2(72, -35)
 texture = ExtResource("1_ig7tw")
 region_enabled = true
 region_rect = Rect2(194, 2, 17, 19)
 
-[node name="plus" type="Sprite2D" parent="." unique_id=1521797701]
+[node name="plus" type="Sprite2D" parent="Keyboard" unique_id=1521797701]
 position = Vector2(90, -36)
 texture = ExtResource("1_ig7tw")
 region_enabled = true
 region_rect = Rect2(212, 3, 17, 17)
 
-[node name="del" type="Sprite2D" parent="." unique_id=1088149462]
+[node name="del" type="Sprite2D" parent="Keyboard" unique_id=1088149462]
 position = Vector2(114, -35)
 texture = ExtResource("1_ig7tw")
 region_enabled = true
 region_rect = Rect2(230, 3, 29, 18)
 
-[node name="tab" type="Sprite2D" parent="." unique_id=180667691]
+[node name="tab" type="Sprite2D" parent="Keyboard" unique_id=180667691]
 position = Vector2(-115, -18)
 texture = ExtResource("1_ig7tw")
 region_enabled = true
 region_rect = Rect2(2, 21, 27, 17)
 
-[node name="q" type="Sprite2D" parent="." unique_id=1930414898]
+[node name="q" type="Sprite2D" parent="Keyboard" unique_id=1930414898]
 position = Vector2(-92, -17)
 texture = ExtResource("1_ig7tw")
 region_enabled = true
 region_rect = Rect2(30, 22, 17, 16)
 
-[node name="w" type="Sprite2D" parent="." unique_id=1995966637]
+[node name="w" type="Sprite2D" parent="Keyboard" unique_id=1995966637]
 position = Vector2(-74, -17)
 texture = ExtResource("1_ig7tw")
 region_enabled = true
 region_rect = Rect2(48, 22, 16, 16)
 
-[node name="e" type="Sprite2D" parent="." unique_id=1418069584]
+[node name="e" type="Sprite2D" parent="Keyboard" unique_id=1418069584]
 position = Vector2(-58, -18)
 texture = ExtResource("1_ig7tw")
 region_enabled = true
 region_rect = Rect2(65, 21, 16, 17)
 
-[node name="r" type="Sprite2D" parent="." unique_id=1318383387]
+[node name="r" type="Sprite2D" parent="Keyboard" unique_id=1318383387]
 position = Vector2(-40, -18)
 texture = ExtResource("1_ig7tw")
 region_enabled = true
 region_rect = Rect2(82, 21, 17, 17)
 
-[node name="t" type="Sprite2D" parent="." unique_id=509349731]
+[node name="t" type="Sprite2D" parent="Keyboard" unique_id=509349731]
 position = Vector2(-22, -17)
 texture = ExtResource("1_ig7tw")
 region_enabled = true
 region_rect = Rect2(99, 22, 18, 16)
 
-[node name="y" type="Sprite2D" parent="." unique_id=848416808]
+[node name="y" type="Sprite2D" parent="Keyboard" unique_id=848416808]
 position = Vector2(-5, -18)
 texture = ExtResource("1_ig7tw")
 region_enabled = true
 region_rect = Rect2(117, 21, 17, 17)
 
-[node name="u" type="Sprite2D" parent="." unique_id=1950443421]
+[node name="u" type="Sprite2D" parent="Keyboard" unique_id=1950443421]
 position = Vector2(12, -17)
 texture = ExtResource("1_ig7tw")
 region_enabled = true
 region_rect = Rect2(134, 21, 17, 17)
 
-[node name="i" type="Sprite2D" parent="." unique_id=1021962276]
+[node name="i" type="Sprite2D" parent="Keyboard" unique_id=1021962276]
 position = Vector2(30, -17)
 texture = ExtResource("1_ig7tw")
 region_enabled = true
 region_rect = Rect2(152, 22, 17, 16)
 
-[node name="o" type="Sprite2D" parent="." unique_id=394394846]
+[node name="o" type="Sprite2D" parent="Keyboard" unique_id=394394846]
 position = Vector2(47, -18)
 texture = ExtResource("1_ig7tw")
 region_enabled = true
 region_rect = Rect2(169, 21, 17, 17)
 
-[node name="p" type="Sprite2D" parent="." unique_id=1217288945]
+[node name="p" type="Sprite2D" parent="Keyboard" unique_id=1217288945]
 position = Vector2(64, -18)
 texture = ExtResource("1_ig7tw")
 region_enabled = true
 region_rect = Rect2(187, 21, 16, 17)
 
-[node name="open_bracket" type="Sprite2D" parent="." unique_id=688501482]
+[node name="open_bracket" type="Sprite2D" parent="Keyboard" unique_id=688501482]
 position = Vector2(82, -18)
 texture = ExtResource("1_ig7tw")
 region_enabled = true
 region_rect = Rect2(204, 20, 17, 18)
 
-[node name="close_bracket" type="Sprite2D" parent="." unique_id=1951271557]
+[node name="close_bracket" type="Sprite2D" parent="Keyboard" unique_id=1951271557]
 position = Vector2(99, -17)
 texture = ExtResource("1_ig7tw")
 region_enabled = true
 region_rect = Rect2(221, 21, 17, 17)
 
-[node name="bar" type="Sprite2D" parent="." unique_id=599152657]
+[node name="bar" type="Sprite2D" parent="Keyboard" unique_id=599152657]
 position = Vector2(119, -18)
 texture = ExtResource("1_ig7tw")
 region_enabled = true
 region_rect = Rect2(239, 20, 20, 18)
 
-[node name="caps" type="Sprite2D" parent="." unique_id=1440046785]
+[node name="caps" type="Sprite2D" parent="Keyboard" unique_id=1440046785]
 position = Vector2(-112, -1)
 texture = ExtResource("1_ig7tw")
 region_enabled = true
 region_rect = Rect2(2, 38, 32, 17)
 
-[node name="a" type="Sprite2D" parent="." unique_id=170369503]
+[node name="a" type="Sprite2D" parent="Keyboard" unique_id=170369503]
 position = Vector2(-86, 0)
 texture = ExtResource("1_ig7tw")
 region_enabled = true
 region_rect = Rect2(36, 39, 18, 17)
 
-[node name="s" type="Sprite2D" parent="." unique_id=1378442876]
+[node name="s" type="Sprite2D" parent="Keyboard" unique_id=1378442876]
 position = Vector2(-69, 0)
 texture = ExtResource("1_ig7tw")
 region_enabled = true
 region_rect = Rect2(54, 39, 15, 17)
 
-[node name="d" type="Sprite2D" parent="." unique_id=1512502867]
+[node name="d" type="Sprite2D" parent="Keyboard" unique_id=1512502867]
 position = Vector2(-51, 0)
 texture = ExtResource("1_ig7tw")
 region_enabled = true
 region_rect = Rect2(71, 39, 17, 17)
 
-[node name="f" type="Sprite2D" parent="." unique_id=2133561199]
+[node name="f" type="Sprite2D" parent="Keyboard" unique_id=2133561199]
 position = Vector2(-35, 0)
 texture = ExtResource("1_ig7tw")
 region_enabled = true
 region_rect = Rect2(87, 39, 17, 17)
 
-[node name="g" type="Sprite2D" parent="." unique_id=340940342]
+[node name="g" type="Sprite2D" parent="Keyboard" unique_id=340940342]
 position = Vector2(-18, 0)
 texture = ExtResource("1_ig7tw")
 region_enabled = true
 region_rect = Rect2(105, 39, 16, 17)
 
-[node name="h" type="Sprite2D" parent="." unique_id=952853680]
+[node name="h" type="Sprite2D" parent="Keyboard" unique_id=952853680]
 texture = ExtResource("1_ig7tw")
 region_enabled = true
 region_rect = Rect2(123, 39, 15, 17)
 
-[node name="j" type="Sprite2D" parent="." unique_id=1075714756]
+[node name="j" type="Sprite2D" parent="Keyboard" unique_id=1075714756]
 position = Vector2(17, 1)
 texture = ExtResource("1_ig7tw")
 region_enabled = true
 region_rect = Rect2(140, 39, 15, 17)
 
-[node name="k" type="Sprite2D" parent="." unique_id=1947907627]
+[node name="k" type="Sprite2D" parent="Keyboard" unique_id=1947907627]
 position = Vector2(34, 0)
 texture = ExtResource("1_ig7tw")
 region_enabled = true
 region_rect = Rect2(157, 39, 16, 17)
 
-[node name="l" type="Sprite2D" parent="." unique_id=74368561]
+[node name="l" type="Sprite2D" parent="Keyboard" unique_id=74368561]
 position = Vector2(51, 0)
 texture = ExtResource("1_ig7tw")
 region_enabled = true
 region_rect = Rect2(174, 39, 16, 17)
 
-[node name="colon" type="Sprite2D" parent="." unique_id=1229598924]
+[node name="colon" type="Sprite2D" parent="Keyboard" unique_id=1229598924]
 position = Vector2(68, 0)
 texture = ExtResource("1_ig7tw")
 region_enabled = true
 region_rect = Rect2(190, 39, 17, 17)
 
-[node name="apostrophe" type="Sprite2D" parent="." unique_id=1715227962]
+[node name="apostrophe" type="Sprite2D" parent="Keyboard" unique_id=1715227962]
 position = Vector2(85, 0)
 texture = ExtResource("1_ig7tw")
 region_enabled = true
 region_rect = Rect2(208, 39, 16, 17)
 
-[node name="return" type="Sprite2D" parent="." unique_id=1014463895]
+[node name="return" type="Sprite2D" parent="Keyboard" unique_id=1014463895]
 position = Vector2(111, 0)
 texture = ExtResource("1_ig7tw")
 region_enabled = true
 region_rect = Rect2(226, 38, 32, 18)
 
-[node name="shift_left" type="Sprite2D" parent="." unique_id=265942108]
+[node name="shift_left" type="Sprite2D" parent="Keyboard" unique_id=265942108]
 position = Vector2(-109, 17)
 texture = ExtResource("1_ig7tw")
 region_enabled = true
 region_rect = Rect2(3, 55, 38, 19)
 
-[node name="z" type="Sprite2D" parent="." unique_id=1905902876]
+[node name="z" type="Sprite2D" parent="Keyboard" unique_id=1905902876]
 position = Vector2(-81, 17)
 texture = ExtResource("1_ig7tw")
 region_enabled = true
 region_rect = Rect2(42, 56, 17, 17)
 
-[node name="x" type="Sprite2D" parent="." unique_id=2003358776]
+[node name="x" type="Sprite2D" parent="Keyboard" unique_id=2003358776]
 position = Vector2(-64, 18)
 texture = ExtResource("1_ig7tw")
 region_enabled = true
 region_rect = Rect2(59, 57, 17, 17)
 
-[node name="c" type="Sprite2D" parent="." unique_id=511858020]
+[node name="c" type="Sprite2D" parent="Keyboard" unique_id=511858020]
 position = Vector2(-46, 18)
 texture = ExtResource("1_ig7tw")
 region_enabled = true
 region_rect = Rect2(76, 57, 17, 16)
 
-[node name="v" type="Sprite2D" parent="." unique_id=886856328]
+[node name="v" type="Sprite2D" parent="Keyboard" unique_id=886856328]
 position = Vector2(-28, 17)
 texture = ExtResource("1_ig7tw")
 region_enabled = true
 region_rect = Rect2(94, 56, 18, 17)
 
-[node name="b" type="Sprite2D" parent="." unique_id=818235035]
+[node name="b" type="Sprite2D" parent="Keyboard" unique_id=818235035]
 position = Vector2(-10, 18)
 texture = ExtResource("1_ig7tw")
 region_enabled = true
 region_rect = Rect2(112, 56, 17, 18)
 
-[node name="n" type="Sprite2D" parent="." unique_id=343410438]
+[node name="n" type="Sprite2D" parent="Keyboard" unique_id=343410438]
 position = Vector2(7, 18)
 texture = ExtResource("1_ig7tw")
 region_enabled = true
 region_rect = Rect2(130, 57, 16, 16)
 
-[node name="m" type="Sprite2D" parent="." unique_id=469853438]
+[node name="m" type="Sprite2D" parent="Keyboard" unique_id=469853438]
 position = Vector2(25, 18)
 texture = ExtResource("1_ig7tw")
 region_enabled = true
 region_rect = Rect2(148, 57, 16, 16)
 
-[node name="angle_left" type="Sprite2D" parent="." unique_id=1716271149]
+[node name="angle_left" type="Sprite2D" parent="Keyboard" unique_id=1716271149]
 position = Vector2(42, 17)
 texture = ExtResource("1_ig7tw")
 region_enabled = true
 region_rect = Rect2(165, 56, 16, 17)
 
-[node name="angle_right" type="Sprite2D" parent="." unique_id=2036515001]
+[node name="angle_right" type="Sprite2D" parent="Keyboard" unique_id=2036515001]
 position = Vector2(59, 18)
 texture = ExtResource("1_ig7tw")
 region_enabled = true
 region_rect = Rect2(182, 57, 16, 16)
 
-[node name="question" type="Sprite2D" parent="." unique_id=100852541]
+[node name="question" type="Sprite2D" parent="Keyboard" unique_id=100852541]
 position = Vector2(77, 18)
 texture = ExtResource("1_ig7tw")
 region_enabled = true
 region_rect = Rect2(200, 57, 15, 16)
 
-[node name="shift_right" type="Sprite2D" parent="." unique_id=126238477]
+[node name="shift_right" type="Sprite2D" parent="Keyboard" unique_id=126238477]
 position = Vector2(107, 18)
 texture = ExtResource("1_ig7tw")
 region_enabled = true
 region_rect = Rect2(216, 56, 45, 17)
 
-[node name="cntrl_left" type="Sprite2D" parent="." unique_id=1552300486]
+[node name="cntrl_left" type="Sprite2D" parent="Keyboard" unique_id=1552300486]
 position = Vector2(-116, 36)
 texture = ExtResource("1_ig7tw")
 region_enabled = true
 region_rect = Rect2(3, 74, 24, 18)
 
-[node name="fn" type="Sprite2D" parent="." unique_id=1077516405]
+[node name="fn" type="Sprite2D" parent="Keyboard" unique_id=1077516405]
 position = Vector2(-96, 36)
 texture = ExtResource("1_ig7tw")
 region_enabled = true
 region_rect = Rect2(27, 74, 16, 19)
 
-[node name="smiley" type="Sprite2D" parent="." unique_id=244371796]
+[node name="smiley" type="Sprite2D" parent="Keyboard" unique_id=244371796]
 position = Vector2(-78, 35)
 texture = ExtResource("1_ig7tw")
 region_enabled = true
 region_rect = Rect2(44, 73, 17, 19)
 
-[node name="alt_left" type="Sprite2D" parent="." unique_id=345973611]
+[node name="alt_left" type="Sprite2D" parent="Keyboard" unique_id=345973611]
 position = Vector2(-61, 36)
 texture = ExtResource("1_ig7tw")
 region_enabled = true
 region_rect = Rect2(62, 75, 16, 17)
 
-[node name="space" type="Sprite2D" parent="." unique_id=461059295]
+[node name="space" type="Sprite2D" parent="Keyboard" unique_id=461059295]
 position = Vector2(-9, 35)
 texture = ExtResource("1_ig7tw")
 region_enabled = true
 region_rect = Rect2(78, 73, 87, 19)
 
-[node name="alt_right" type="Sprite2D" parent="." unique_id=1179001296]
+[node name="alt_right" type="Sprite2D" parent="Keyboard" unique_id=1179001296]
 position = Vector2(43, 35)
 texture = ExtResource("1_ig7tw")
 region_enabled = true
 region_rect = Rect2(166, 74, 16, 17)
 
-[node name="cntrl_right" type="Sprite2D" parent="." unique_id=575191023]
+[node name="cntrl_right" type="Sprite2D" parent="Keyboard" unique_id=575191023]
 position = Vector2(66, 36)
 texture = ExtResource("1_ig7tw")
 region_enabled = true
 region_rect = Rect2(184, 74, 25, 18)
 
-[node name="left_arrow" type="Sprite2D" parent="." unique_id=1935624606]
+[node name="left_arrow" type="Sprite2D" parent="Keyboard" unique_id=1935624606]
 position = Vector2(87, 36)
 texture = ExtResource("1_ig7tw")
 region_enabled = true
 region_rect = Rect2(210, 74, 15, 17)
 
-[node name="up_arrow" type="Sprite2D" parent="." unique_id=1315898522]
+[node name="up_arrow" type="Sprite2D" parent="Keyboard" unique_id=1315898522]
 position = Vector2(104, 31)
 texture = ExtResource("1_ig7tw")
 region_enabled = true
 region_rect = Rect2(226, 74, 15, 8)
 
-[node name="down_arrow" type="Sprite2D" parent="." unique_id=1535141072]
+[node name="down_arrow" type="Sprite2D" parent="Keyboard" unique_id=1535141072]
 position = Vector2(104, 40)
 texture = ExtResource("1_ig7tw")
 region_enabled = true
 region_rect = Rect2(226, 83, 16, 8)
 
-[node name="right_arrow" type="Sprite2D" parent="." unique_id=601140981]
+[node name="right_arrow" type="Sprite2D" parent="Keyboard" unique_id=601140981]
 position = Vector2(120, 36)
 texture = ExtResource("1_ig7tw")
 region_enabled = true
 region_rect = Rect2(243, 74, 16, 17)
+
+[node name="Timer" type="Timer" parent="." unique_id=1795942281]
+autostart = true
+
+[node name="Enemies" type="Node" parent="." unique_id=1840348273]
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=2120289010]
+position = Vector2(400, 200)
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

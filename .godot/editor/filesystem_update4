@@ -1,2 +1,5 @@
 res://main.tscn
+res://keyboard.gd
 res://main.gd
+res://enemy/enemy.gd
+res://gamestate.gd
