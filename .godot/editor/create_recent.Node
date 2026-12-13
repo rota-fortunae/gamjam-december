@@ -1,12 +1,14 @@
 Label
+CollisionShape2D
+ShapeCast2D
+Area2D
+LineEdit
 Node2D
 Node
 AnimationTree
 VisibleOnScreenEnabler2D
-Area2D
 RigidBody2D
 CharacterBody2D
-CollisionShape2D
 Sprite2D
 Camera2D
 Timer

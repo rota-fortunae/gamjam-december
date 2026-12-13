@@ -4,6 +4,8 @@
 [ext_resource type="Shader" uid="uid://buvihm4e08bj7" path="res://background.gdshader" id="2_1bvp3"]
 [ext_resource type="Script" uid="uid://c0rha7revbh67" path="res://main.gd" id="2_h2yge"]
 [ext_resource type="Script" uid="uid://c6r43mdfcvif6" path="res://keyboard.gd" id="3_1bvp3"]
+[ext_resource type="Script" uid="uid://cxr4dpb3ded8v" path="res://line_edit.gd" id="5_lquwl"]
+[ext_resource type="Script" uid="uid://bhvc4gsrstlsy" path="res://area_2d.gd" id="6_7mycd"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_1bvp3"]
 shader = ExtResource("2_1bvp3")
@@ -22,6 +24,9 @@ width = 1000
 height = 600
 noise = SubResource("FastNoiseLite_h2yge")
 color_ramp = SubResource("Gradient_272bh")
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_lquwl"]
+size = Vector2(400, 92)
 
 [node name="Main" type="Node" unique_id=410285954]
 script = ExtResource("2_h2yge")
@@ -429,11 +434,39 @@ position = Vector2(400, 200)
 
 [node name="Bullets" type="Node" parent="." unique_id=2001844836]
 
-[node name="Label" type="Label" parent="." unique_id=381787281]
+[node name="TopLabel" type="Label" parent="." unique_id=381787281]
 offset_left = 236.0
 offset_top = 22.0
 offset_right = 416.0
 offset_bottom = 45.0
+theme_override_colors/font_color = Color(1, 0.5568628, 0.5019608, 1)
 text = "this should be replaced"
 
+[node name="LineEdit" type="LineEdit" parent="." unique_id=1608648214]
+offset_left = 366.0
+offset_top = 274.0
+offset_right = 434.5
+offset_bottom = 305.0
+theme_override_colors/font_color = Color(1, 0.5568628, 0.5019608, 1)
+alignment = 1
+backspace_deletes_composite_character_enabled = true
+deselect_on_focus_loss_enabled = false
+script = ExtResource("5_lquwl")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=534585502]
+script = ExtResource("6_7mycd")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=470303193]
+position = Vector2(400, 354)
+shape = SubResource("RectangleShape2D_lquwl")
+
+[node name="HealthLabel" type="Label" parent="." unique_id=479171907]
+offset_left = 206.0
+offset_top = 277.0
+offset_right = 274.0
+offset_bottom = 300.0
+text = "health = "
+
 [connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
+[connection signal="text_submitted" from="LineEdit" to="." method="_on_line_edit_text_submitted"]
+[connection signal="text_submitted" from="LineEdit" to="LineEdit" method="_on_text_submitted"]

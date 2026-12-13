@@ -71,19 +71,19 @@ func _process(_delta: float) -> void:
 			_set_textures(nodes, TEXTURE_CLICKED)
 		if Input.is_action_just_released(action):
 			_set_textures(nodes, TEXTURE_NORMAL)
-			_spawn_bullets(nodes)
+		#	_spawn_bullets(nodes)
 
 
 func _set_textures(nodes: Array, tex: Texture2D) -> void:
 	for node in nodes:
 		node.texture = tex
-
-func _spawn_bullets(nodes: Array) -> void:
-	for node in nodes:
-		spawn_bullet(node.global_position)
-
-func spawn_bullet(key_position: Vector2) -> void:
-	var bullet = BULLET.instantiate()
-	bullet.position = key_position
-	bullet.target = Gamestate.lowest_enemy
-	BULLETS.add_child(bullet)
+#
+#func _spawn_bullets(nodes: Array) -> void:
+#	for node in nodes:
+#		spawn_bullet(node.global_position)
+#
+#func spawn_bullet(key_position: Vector2) -> void:
+#	var bullet = BULLET.instantiate()
+#	bullet.position = key_position
+#	bullet.target = Gamestate.lowest_enemy
+#	BULLETS.add_child(bullet)
