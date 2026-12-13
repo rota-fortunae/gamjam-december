@@ -14,3 +14,4 @@ res://enemy/enemy.gd
 res://globals/sfx/sfx_player.gd
 res://globals/sfx/sfx_player.tscn
 res://theme.tres
+res://win_screen/win_screen.gd

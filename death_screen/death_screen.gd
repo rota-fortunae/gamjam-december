@@ -6,6 +6,7 @@ func _ready() -> void:
 	GameState.health = 100
 	GameState.enemies = []
 	GameState.lowest_enemy = null
+	GameState.enemies_killed = 0
 	$Score.text = "u killed " + str(GameState.enemies_killed) + " enemies! gud job."
 
 func _on_menu_button_pressed() -> void:

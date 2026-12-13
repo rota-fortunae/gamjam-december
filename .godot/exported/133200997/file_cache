@@ -4,7 +4,8 @@ res://background/background.tscn::9b068de1a8965148fd3ca421283bdb2a::1797171337::
 res://bullet/bullet.tscn::46259f42ab5a00840f1a39fcf55665f8::1797163455::res://.godot/exported/133200997/export-b76706a2aa0e739961a1ea57e3b62984-bullet.scn
 res://death_screen/death_screen.tscn::391167c432e5ef4e17aaea58e90d1564::1797172261::res://.godot/exported/133200997/export-8f853378a0458d9cb3268c49ef216bd5-death_screen.scn
 res://enemy/enemy.tscn::e894939eb665f70df52c98c4c8779995::1797169751::res://.godot/exported/133200997/export-7a7ef7eb2aa2d13d5f77526465e49dfc-enemy.scn
-res://globals/sfx/sfx_player.tscn::ba28cb179e17744f508dd84c33e78471::1797163555::res://.godot/exported/133200997/export-ba9f200e89b9702e514c8ccd9d5fd01a-sfx_player.scn
-res://start_screen/start_screen.tscn::ffdd016edf260b27cd4ba916723ba6ea::1797172261::res://.godot/exported/133200997/export-7ba6873f8f092eb8ff387033d14134c8-start_screen.scn
-res://win_screen/win_screen.tscn::59bd471b585659c690afa22d15bb52d3::1797172261::res://.godot/exported/133200997/export-2078ab706bb010dd6f3fbb0e18dcb893-win_screen.scn
-res://main.tscn::6343f1258398fd4798166500415a4cf6::1797173027::res://.godot/exported/133200997/export-3070c538c03ee49b7677ff960a3f5195-main.scn
+res://globals/sfx/sfx_player.tscn::ce03cfbcfd761f77071c508dc609a6ab::1797176190::res://.godot/exported/133200997/export-ba9f200e89b9702e514c8ccd9d5fd01a-sfx_player.scn
+res://start_screen/start_screen.tscn::085963e73b9b362ae2e4cf390aa0e121::1797176381::res://.godot/exported/133200997/export-7ba6873f8f092eb8ff387033d14134c8-start_screen.scn
+res://win_screen/win_screen.tscn::59bd471b585659c690afa22d15bb52d3::1797176551::res://.godot/exported/133200997/export-2078ab706bb010dd6f3fbb0e18dcb893-win_screen.scn
+res://main.tscn::1a675bb243b85e0db08290d8014882a3::1797175829::res://.godot/exported/133200997/export-3070c538c03ee49b7677ff960a3f5195-main.scn
+res://theme.tres::40754ce0b42b507a2cc38c1db7c5bbce::1797175919::res://.godot/exported/133200997/export-1b11a992ebcc6f262e4ee4a4db300a0d-theme.res
