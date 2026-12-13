@@ -8,3 +8,4 @@ res://background/background.tscn
 res://main.tscn
 res://win_screen/win_screen.tscn
 res://death_screen/death_screen.tscn
+res://main.gd
