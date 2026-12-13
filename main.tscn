@@ -7,38 +7,10 @@
 [ext_resource type="Script" uid="uid://dr1eo67wicxlo" path="res://camera_2d.gd" id="5_272bh"]
 [ext_resource type="Script" uid="uid://cxr4dpb3ded8v" path="res://line_edit.gd" id="5_lquwl"]
 [ext_resource type="Script" uid="uid://bhvc4gsrstlsy" path="res://area_2d.gd" id="6_7mycd"]
+[ext_resource type="Theme" uid="uid://b0i6ijb3pwy0r" path="res://theme.tres" id="8_5vw27"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_lquwl"]
 size = Vector2(400, 92)
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_272bh"]
-bg_color = Color(0.2901961, 0.14117648, 0.5019608, 1)
-border_width_left = 2
-border_width_top = 2
-border_width_right = 2
-border_width_bottom = 2
-border_color = Color(0.18039216, 0.03137255, 0.15294118, 1)
-corner_radius_top_left = 2
-corner_radius_top_right = 2
-corner_radius_bottom_right = 2
-corner_radius_bottom_left = 2
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_5vw27"]
-bg_color = Color(0.7764706, 0.22352941, 0.6156863, 1)
-border_width_left = 2
-border_width_top = 2
-border_width_right = 2
-border_width_bottom = 2
-border_color = Color(0.18142834, 0.032671943, 0.15784755, 1)
-corner_radius_top_left = 2
-corner_radius_top_right = 2
-corner_radius_bottom_right = 2
-corner_radius_bottom_left = 2
-
-[sub_resource type="Theme" id="Theme_7mycd"]
-ProgressBar/colors/font_color = Color(0.18039216, 0.03137255, 0.15294118, 1)
-ProgressBar/styles/background = SubResource("StyleBoxFlat_272bh")
-ProgressBar/styles/fill = SubResource("StyleBoxFlat_5vw27")
 
 [sub_resource type="Gradient" id="Gradient_272bh"]
 offsets = PackedFloat32Array(0.009079118, 0.81193256, 1)
@@ -489,7 +461,7 @@ offset_left = 204.0
 offset_top = 277.0
 offset_right = 308.0
 offset_bottom = 304.0
-theme = SubResource("Theme_7mycd")
+theme = ExtResource("8_5vw27")
 step = 5.0
 value = 100.0
 

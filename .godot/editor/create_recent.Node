@@ -1,13 +1,13 @@
+AnimatedSprite2D
+Button
 TextureRect
 ColorRect
 Node
 ProgressBar
 Node2D
 Control
-AnimatedSprite2D
 Label
 TextureButton
-Button
 HSlider
 CollisionShape2D
 ShapeCast2D

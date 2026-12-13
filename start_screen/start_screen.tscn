@@ -2,13 +2,53 @@
 
 [ext_resource type="Script" uid="uid://boayo8ju1w5dp" path="res://start_screen/start_screen.gd" id="1_rs4r3"]
 [ext_resource type="PackedScene" uid="uid://cogk2ikvc5iwv" path="res://background/background.tscn" id="2_8bm5k"]
+[ext_resource type="Texture2D" uid="uid://5km3defujh3r" path="res://assets/start_screen/start0000.png" id="3_5vdfa"]
+[ext_resource type="Texture2D" uid="uid://cv5kxnkpwjpfk" path="res://assets/start_screen/start0001.png" id="4_5hd7j"]
+[ext_resource type="Texture2D" uid="uid://c4p6c8gtwyxcx" path="res://assets/start_screen/button0000.png" id="5_30j53"]
+[ext_resource type="Texture2D" uid="uid://cxkdl3u2h6mu3" path="res://assets/start_screen/button0001.png" id="6_mja4r"]
+[ext_resource type="Theme" uid="uid://b0i6ijb3pwy0r" path="res://theme.tres" id="7_5hd7j"]
 
-[sub_resource type="FastNoiseLite" id="FastNoiseLite_8bm5k"]
+[sub_resource type="AtlasTexture" id="AtlasTexture_a1tsa"]
+atlas = ExtResource("3_5vdfa")
+region = Rect2(0, 0, 300, 300)
 
-[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_s75lj"]
-width = 200
-height = 100
-noise = SubResource("FastNoiseLite_8bm5k")
+[sub_resource type="SpriteFrames" id="SpriteFrames_q8jnp"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_a1tsa")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_5hd7j")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_ssqdr"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("5_30j53")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_mja4r")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_agb75"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_5hd7j"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_5vdfa"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_mja4r"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_30j53"]
 
 [node name="StartScreen" type="Control" unique_id=1974044690]
 layout_mode = 3
@@ -19,42 +59,38 @@ script = ExtResource("1_rs4r3")
 position = Vector2(200, 200)
 metadata/_edit_lock_ = true
 
-[node name="StartButton" type="TextureButton" parent="." unique_id=877197889]
-layout_mode = 0
-offset_left = 94.0
-offset_top = 165.0
-offset_right = 294.0
-offset_bottom = 265.0
-texture_normal = SubResource("NoiseTexture2D_s75lj")
+[node name="Text" type="AnimatedSprite2D" parent="." unique_id=1465208337]
+position = Vector2(200.50002, 199.99998)
+scale = Vector2(1.33, 1.3333333)
+sprite_frames = SubResource("SpriteFrames_q8jnp")
+autoplay = "default"
+
+[node name="Button2" type="AnimatedSprite2D" parent="." unique_id=555147864]
+position = Vector2(235, 128)
+sprite_frames = SubResource("SpriteFrames_ssqdr")
+autoplay = "default"
 
 [node name="VolumeHSlider" type="HSlider" parent="." unique_id=158105374]
 layout_mode = 0
-offset_left = 11.0
-offset_top = 371.0
+offset_left = 130.0
+offset_top = 347.0
 offset_right = 389.0
-offset_bottom = 387.0
+offset_bottom = 363.0
+theme = ExtResource("7_5hd7j")
 max_value = 1.0
 step = 0.05
 value = 0.5
 
-[node name="VolumeLabel" type="Label" parent="." unique_id=348316382]
+[node name="Button" type="Button" parent="." unique_id=1953398779]
 layout_mode = 0
-offset_left = 25.0
-offset_top = 344.0
-offset_right = 84.0
-offset_bottom = 367.0
-text = "Volume"
+offset_left = 174.0
+offset_top = 95.0
+offset_right = 299.0
+offset_bottom = 159.0
+theme_override_styles/normal = SubResource("StyleBoxEmpty_agb75")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_5hd7j")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_5vdfa")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_mja4r")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_30j53")
 
-[node name="Label" type="Label" parent="." unique_id=2049413668]
-layout_mode = 0
-offset_left = 125.0
-offset_top = 63.0
-offset_right = 463.0
-offset_bottom = 247.0
-text = "EPIC COOL GAEM
-start buton
-| 
-V"
-
-[connection signal="pressed" from="StartButton" to="." method="_on_start_button_pressed"]
 [connection signal="value_changed" from="VolumeHSlider" to="." method="_on_volume_h_slider_value_changed"]
