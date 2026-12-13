@@ -1,7 +1,6 @@
-extends CharacterBody2D
+extends RigidBody2D
 class_name Bullet
 
-var SPEED = 10
 @export var target : Enemy = null 
 
 # Called when the node enters the scene tree for the first time.
@@ -11,8 +10,7 @@ func _ready() -> void:
 func _physics_process(delta: float) -> void:
 	if target == null:
 		queue_free() 
-	position.direction_to(target.position)
-	velocity = position.direction_to(target.position) * SPEED
-	
-	move_and_slide()
+	else:
+		position.direction_to(target.position)
+		linear_velocity = position.direction_to(target.position) * Gamestate.BULLET_SPEED 
 	

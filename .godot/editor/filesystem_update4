@@ -9,3 +9,4 @@ res://globals/GameState.gd
 res://globals/sfx/sfx_player.gd
 res://enemy/enemy.gd
 res://globals/Gamestate.gd
+res://enemy/enemy.tscn

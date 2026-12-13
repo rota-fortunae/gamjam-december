@@ -17,16 +17,14 @@ config/icon="res://assets/programmer_art/icon.svg"
 
 [autoload]
 
-SFX="*uid://d1mff478o3ug3"
 Gamestate="*uid://bxqbm14qvvyk5"
 
 [display]
 
-window/size/viewport_width=1200
-window/size/viewport_height=1200
+window/size/viewport_width=400
+window/size/viewport_height=400
 window/stretch/mode="canvas_items"
 window/stretch/aspect="expand"
-window/stretch/scale=3.0
 
 [editor_plugins]
 
@@ -1159,6 +1157,8 @@ joypads/ignore_joypad_on_unfocused_application=true
 [physics]
 
 3d/physics_engine="Jolt Physics"
+2d/default_gravity=0.0
+2d/default_gravity_vector=Vector2(0, 0)
 
 [rendering]
 
