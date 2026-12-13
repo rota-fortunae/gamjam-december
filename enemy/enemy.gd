@@ -1,4 +1,4 @@
-extends RigidBody2D
+extends Area2D
 class_name Enemy
 
 # Called when the node enters the scene tree for the first time.
@@ -9,7 +9,7 @@ func _ready() -> void:
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _physics_process(delta: float) -> void:
-	linear_velocity = Vector2(0, Gamestate.ENEMY_SPEED) 
+	position.y += Gamestate.ENEMY_SPEED * delta 
 	
 func suicide():
 	Gamestate.enemies.remove_at(Gamestate.enemies.find(self))
@@ -17,5 +17,4 @@ func suicide():
 
 func _on_body_entered(body: Node) -> void:
 	if body is Bullet:
-		print("asdlfihasleif")
 		suicide()
