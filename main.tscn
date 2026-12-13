@@ -1,9 +1,9 @@
 [gd_scene format=3 uid="uid://bpglkvxcgxpra"]
 
-[ext_resource type="Script" uid="uid://c0rha7revbh67" path="res://main.gd" id="1_0xm2m"]
 [ext_resource type="Texture2D" uid="uid://c1r25c37t25o" path="res://assets/keyboard.png" id="1_ig7tw"]
 [ext_resource type="Shader" uid="uid://buvihm4e08bj7" path="res://background.gdshader" id="2_1bvp3"]
-[ext_resource type="Script" uid="uid://c6r43mdfcvif6" path="res://keyboard.gd" id="2_h2yge"]
+[ext_resource type="Script" uid="uid://c0rha7revbh67" path="res://main.gd" id="2_h2yge"]
+[ext_resource type="Script" uid="uid://c6r43mdfcvif6" path="res://keyboard.gd" id="3_1bvp3"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_1bvp3"]
 shader = ExtResource("2_1bvp3")
@@ -24,7 +24,7 @@ noise = SubResource("FastNoiseLite_h2yge")
 color_ramp = SubResource("Gradient_272bh")
 
 [node name="Main" type="Node" unique_id=410285954]
-script = ExtResource("1_0xm2m")
+script = ExtResource("2_h2yge")
 
 [node name="Background" type="Sprite2D" parent="." unique_id=320303178]
 texture_repeat = 2
@@ -34,7 +34,7 @@ texture = SubResource("NoiseTexture2D_lquwl")
 
 [node name="Keyboard" type="Node2D" parent="." unique_id=1538420948]
 position = Vector2(400, 354)
-script = ExtResource("2_h2yge")
+script = ExtResource("3_1bvp3")
 
 [node name="tilde" type="Sprite2D" parent="Keyboard" unique_id=2060656268]
 position = Vector2(-120, -35)

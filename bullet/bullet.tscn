@@ -3,8 +3,15 @@
 [ext_resource type="Script" uid="uid://bxkggf4hvtdk1" path="res://bullet/bullet.gd" id="1_6wip1"]
 [ext_resource type="Texture2D" uid="uid://ldwny10fp8sp" path="res://assets/programmer_art/bullet.png" id="1_k2aps"]
 
-[node name="Bullet" type="Node2D" unique_id=1499692581]
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_6wip1"]
+size = Vector2(9, 14)
+
+[node name="Bullet" type="CharacterBody2D" unique_id=1180976302]
 script = ExtResource("1_6wip1")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=738957816]
 texture = ExtResource("1_k2aps")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1556399097]
+position = Vector2(-0.5, 0)
+shape = SubResource("RectangleShape2D_6wip1")

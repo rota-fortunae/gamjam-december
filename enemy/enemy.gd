@@ -5,12 +5,12 @@ class_name Enemy
 func _ready() -> void:
 	name = "Enemy" + str(Time.get_ticks_msec())
 	position = Vector2(randi_range(0, 800), -220)
-	GameState.enemies.append(self)
+	Gamestate.enemies.append(self)
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _physics_process(delta: float) -> void:
-	position.y += GameState.ENEMY_SPEED * delta
+	position.y += Gamestate.ENEMY_SPEED * delta
 	
 func suicide():
-	GameState.enemies.remove_at(GameState.enemies.find(self))
+	Gamestate.enemies.remove_at(Gamestate.enemies.find(self))
 	queue_free()

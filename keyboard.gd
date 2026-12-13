@@ -85,4 +85,5 @@ func _spawn_bullets(nodes: Array) -> void:
 func spawn_bullet(key_position: Vector2) -> void:
 	var bullet = BULLET.instantiate()
 	bullet.position = key_position
+	bullet.target = Gamestate.lowest_enemy
 	BULLETS.add_child(bullet)

@@ -3,13 +3,13 @@ extends Node
 const ENEMY = preload("uid://baxlf1h8y60x0")
 
 func _process(delta: float) -> void:
-	if GameState.enemies.size() > 0:
-		GameState.lowest_enemy = GameState.enemies[0]
-		for enemy in GameState.enemies:
-			if enemy.position.y > GameState.lowest_enemy.position.y:
-				GameState.lowest_enemy = enemy
+	if Gamestate.enemies.size() > 0:
+		Gamestate.lowest_enemy = Gamestate.enemies[0]
+		for enemy in Gamestate.enemies:
+			if enemy.position.y > Gamestate.lowest_enemy.position.y:
+				Gamestate.lowest_enemy = enemy
 	else:
-		GameState.lowest_enemy = null
+		Gamestate.lowest_enemy = null
 		
 func _on_timer_timeout() -> void:
 	var enemy = ENEMY.instantiate()
