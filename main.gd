@@ -20,7 +20,7 @@ func _process(delta: float) -> void:
 	else:
 		GameState.lowest_enemy = null
 	
-	$HealthLabel.text = "hp: "+ str(GameState.health)
+	$HealthBar.value = GameState.health
 	
 	if textlist == []:
 		get_tree().change_scene_to_file("uid://dyv6k5q06w6vx") #Win Screen
