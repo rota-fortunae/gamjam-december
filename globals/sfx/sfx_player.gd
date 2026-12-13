@@ -41,6 +41,11 @@ enum Id {
 	YAY,
 	BUTTON_HOVER,
 	BUTTON_PRESS,
+	MEOW,
+	EXPLOSION_DISTANT1,
+	EXPLOSION_DISTANT2,
+	EXPLOSION_DISTANT3,
+	SPACE,
 }
 
 const PRINT_DEBUG_MESSAGES: bool = false
@@ -109,7 +114,7 @@ func play(id: Id, loop: bool = false, volume_mod: float = 0.0, pitch_mod: float 
 ## [param pitch_mod]: Pitch that is added after variation is calculated. [br]
 ## [br]
 ## Returns the newly instantiated [AudioStreamPlayer]
-func play_random(ids: Array[Id] = [], loop: bool = false, volume_mod: float = 0.0, pitch_mod: float = 0.0) -> AudioStreamPlayer:
+func play_random(ids = [], loop: bool = false, volume_mod: float = 0.0, pitch_mod: float = 0.0) -> AudioStreamPlayer:
 	var sound: int = randi_range(0,ids.size() - 1)
 	var id: Id = ids[sound]
 	var audio_stream_player: AudioStreamPlayer = SFX.play(id, loop, volume_mod, pitch_mod)

@@ -24,6 +24,7 @@ func suicide():
 func _on_body_entered(body: Node) -> void:
 	if body is Bullet:
 		GameState.enemies_killed += 1
+		SFX.play_random([SFX.Id.EXPLOSION_DISTANT1, SFX.Id.EXPLOSION_DISTANT2, SFX.Id.EXPLOSION_DISTANT3])
 		suicide()
 
 func _on_area_entered(area: Area2D) -> void:

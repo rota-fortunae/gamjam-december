@@ -2,9 +2,45 @@
 
 [ext_resource type="Script" uid="uid://bd72oavygow1d" path="res://win_screen/win_screen.gd" id="1_wruv5"]
 [ext_resource type="PackedScene" uid="uid://cogk2ikvc5iwv" path="res://background/background.tscn" id="2_vgi6e"]
+[ext_resource type="Texture2D" uid="uid://cu3mmpnqg345d" path="res://assets/death_screen/dr house0000.png" id="3_20pee"]
+[ext_resource type="Texture2D" uid="uid://iqmsh3b3ndyv" path="res://assets/win_screen.png" id="3_ket4b"]
+[ext_resource type="Texture2D" uid="uid://ugqk60n14d4r" path="res://assets/retry_or_home.png" id="4_wpp0q"]
+[ext_resource type="Texture2D" uid="uid://u4nguiyp5evv" path="res://assets/death_screen/dr house0001.png" id="4_ykwum"]
+[ext_resource type="Texture2D" uid="uid://bfcx70puxh4tl" path="res://assets/death_screen/retrynow0000.png" id="5_4f8e7"]
+[ext_resource type="Texture2D" uid="uid://x3e7nj8u6y6" path="res://assets/death_screen/retrynow0001.png" id="6_syaja"]
+[ext_resource type="AudioStream" uid="uid://b8ovg26xq0rdi" path="res://assets/sound/sfx/meow.wav" id="9_ykwum"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_d7xsw"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_20pee")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_ykwum")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_jpn8j"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("5_4f8e7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_syaja")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
 
 [sub_resource type="Gradient" id="Gradient_nk1bp"]
-colors = PackedColorArray(0.49411765, 0, 0, 1, 1, 0.4117647, 1, 1)
+offsets = PackedFloat32Array(0, 0.99498326)
+colors = PackedColorArray(0.49411765, 0, 0, 0.34117648, 1, 0.4117647, 1, 0.26666668)
 
 [sub_resource type="GradientTexture2D" id="GradientTexture2D_vgi6e"]
 gradient = SubResource("Gradient_nk1bp")
@@ -12,11 +48,21 @@ fill_from = Vector2(0.17521368, 0.8440171)
 
 [sub_resource type="Gradient" id="Gradient_03nxu"]
 offsets = PackedFloat32Array(0.0074850298, 0.99850297)
-colors = PackedColorArray(0.104597606, 0.38494, 0.37493235, 1, 0.68050814, 0.75037646, 0.97039527, 1)
+colors = PackedColorArray(0.105882354, 0.38431373, 0.3764706, 0.25882354, 0.68235296, 0.7490196, 0.96862745, 0.4117647)
 
 [sub_resource type="GradientTexture2D" id="GradientTexture2D_ket4b"]
 gradient = SubResource("Gradient_03nxu")
 fill_from = Vector2(0.21153846, 0.76495725)
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_sykfk"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_05bmg"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_1nyj7"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_c704v"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_2ho8t"]
 
 [node name="WinScreen" type="Control" unique_id=863060489]
 layout_mode = 3
@@ -26,41 +72,52 @@ script = ExtResource("1_wruv5")
 [node name="Background" parent="." unique_id=1147713050 instance=ExtResource("2_vgi6e")]
 position = Vector2(200, 200)
 
-[node name="Label" type="Label" parent="." unique_id=2143071123]
-layout_mode = 0
-offset_right = 258.0
-offset_bottom = 144.0
-text = "u win!!! ur such a good kitty typing out the 
-wiki page for gambling
+[node name="MenuButtonSprite" type="AnimatedSprite2D" parent="." unique_id=1898662851]
+position = Vector2(100, 178)
+sprite_frames = SubResource("SpriteFrames_d7xsw")
+autoplay = "default"
 
-Mwah <333"
+[node name="RestartButtonSprite" type="AnimatedSprite2D" parent="." unique_id=710849793]
+position = Vector2(214, 278)
+sprite_frames = SubResource("SpriteFrames_jpn8j")
+autoplay = "default"
 
 [node name="MenuButton" type="TextureButton" parent="." unique_id=574969495]
 layout_mode = 0
-offset_left = 45.0
-offset_top = 152.0
-offset_right = 109.0
-offset_bottom = 216.0
+offset_left = 75.0
+offset_top = 157.0
+offset_right = 139.0
+offset_bottom = 221.0
 texture_normal = SubResource("GradientTexture2D_vgi6e")
 
 [node name="RestartButton" type="TextureButton" parent="." unique_id=417777150]
 layout_mode = 0
-offset_left = 254.0
-offset_top = 209.0
-offset_right = 318.0
-offset_bottom = 273.0
+offset_left = 178.0
+offset_top = 241.0
+offset_right = 242.0
+offset_bottom = 305.0
 texture_normal = SubResource("GradientTexture2D_ket4b")
 
-[node name="Label2" type="Label" parent="." unique_id=596133559]
-layout_mode = 0
-offset_left = 149.0
-offset_top = 143.0
-offset_right = 250.0
-offset_bottom = 270.0
-text = "
-<-- goe home
+[node name="Text" type="Sprite2D" parent="." unique_id=754687289]
+position = Vector2(164, 145)
+texture = ExtResource("3_ket4b")
 
-retry ->"
+[node name="RetryOrHome" type="Sprite2D" parent="." unique_id=1559138599]
+position = Vector2(166, 219)
+texture = ExtResource("4_wpp0q")
+
+[node name="Button" type="Button" parent="." unique_id=14176409]
+layout_mode = 0
+offset_left = 215.0
+offset_top = 183.0
+offset_right = 302.0
+offset_bottom = 240.0
+theme_override_sounds/pressed_sound = ExtResource("9_ykwum")
+theme_override_styles/normal = SubResource("StyleBoxEmpty_sykfk")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_05bmg")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_1nyj7")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_c704v")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_2ho8t")
 
 [connection signal="pressed" from="MenuButton" to="." method="_on_menu_button_pressed"]
 [connection signal="pressed" from="RestartButton" to="." method="_on_restart_button_pressed"]

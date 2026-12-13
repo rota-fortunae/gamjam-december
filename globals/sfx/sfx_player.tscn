@@ -16,6 +16,10 @@
 [ext_resource type="AudioStream" uid="uid://pya28ehpqs4a" path="res://assets/sound/sfx/sad_trumpet.mp3" id="14_itals"]
 [ext_resource type="AudioStream" uid="uid://c0ax0liew43cx" path="res://assets/sound/sfx/button_hover.wav" id="15_sykfk"]
 [ext_resource type="AudioStream" uid="uid://do6pgculadb5" path="res://assets/sound/sfx/button_click.mp3" id="16_05bmg"]
+[ext_resource type="AudioStream" uid="uid://ct2jgvgtiit0y" path="res://assets/sound/sfx/distant_explosions/explosion_distant1.wav" id="17_c704v"]
+[ext_resource type="AudioStream" uid="uid://dp6xfgn5w3o3q" path="res://assets/sound/sfx/distant_explosions/explosion_distant2.wav" id="18_2ho8t"]
+[ext_resource type="AudioStream" uid="uid://140ok7sx1rpg" path="res://assets/sound/sfx/distant_explosions/explosion_distant3.wav" id="19_jl0vw"]
+[ext_resource type="AudioStream" uid="uid://ynahbj0h1oqy" path="res://assets/sound/sfx/space.mp3" id="20_2ho8t"]
 
 [sub_resource type="Resource" id="Resource_5vw27"]
 script = ExtResource("2_e4rca")
@@ -80,14 +84,14 @@ script = ExtResource("2_e4rca")
 stream = ExtResource("12_c704v")
 metadata/_custom_type_script = "uid://4pu2p7wrdqi"
 
-[sub_resource type="Resource" id="Resource_itals"]
-script = ExtResource("2_e4rca")
-stream = ExtResource("13_w1kx6")
-metadata/_custom_type_script = "uid://4pu2p7wrdqi"
-
 [sub_resource type="Resource" id="Resource_4buoc"]
 script = ExtResource("2_e4rca")
 stream = ExtResource("14_itals")
+metadata/_custom_type_script = "uid://4pu2p7wrdqi"
+
+[sub_resource type="Resource" id="Resource_itals"]
+script = ExtResource("2_e4rca")
+stream = ExtResource("13_w1kx6")
 metadata/_custom_type_script = "uid://4pu2p7wrdqi"
 
 [sub_resource type="Resource" id="Resource_1nyj7"]
@@ -98,6 +102,28 @@ metadata/_custom_type_script = "uid://4pu2p7wrdqi"
 [sub_resource type="Resource" id="Resource_c704v"]
 script = ExtResource("2_e4rca")
 stream = ExtResource("16_05bmg")
+metadata/_custom_type_script = "uid://4pu2p7wrdqi"
+
+[sub_resource type="Resource" id="Resource_idabs"]
+script = ExtResource("2_e4rca")
+stream = ExtResource("17_c704v")
+metadata/_custom_type_script = "uid://4pu2p7wrdqi"
+
+[sub_resource type="Resource" id="Resource_crtpl"]
+script = ExtResource("2_e4rca")
+stream = ExtResource("18_2ho8t")
+metadata/_custom_type_script = "uid://4pu2p7wrdqi"
+
+[sub_resource type="Resource" id="Resource_h4csc"]
+script = ExtResource("2_e4rca")
+stream = ExtResource("19_jl0vw")
+metadata/_custom_type_script = "uid://4pu2p7wrdqi"
+
+[sub_resource type="Resource" id="Resource_2ho8t"]
+script = ExtResource("2_e4rca")
+stream = ExtResource("20_2ho8t")
+volume = -3.0
+pitch = 0.7
 metadata/_custom_type_script = "uid://4pu2p7wrdqi"
 
 [node name="SfxPlayer" type="Node" unique_id=1790965844]
@@ -117,5 +143,9 @@ id_to_setting = Dictionary[int, ExtResource("2_e4rca")]({
 10: SubResource("Resource_4buoc"),
 11: SubResource("Resource_itals"),
 12: SubResource("Resource_1nyj7"),
-13: SubResource("Resource_c704v")
+13: SubResource("Resource_c704v"),
+15: SubResource("Resource_idabs"),
+16: SubResource("Resource_crtpl"),
+17: SubResource("Resource_h4csc"),
+18: SubResource("Resource_2ho8t")
 })

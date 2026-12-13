@@ -2,6 +2,9 @@ extends Control
 
 var explosion_clicks: int = 0
 
+func _ready() -> void:
+	SFX.play(SFX.Id.SPACE, true)
+
 func _on_start_button_pressed() -> void:
 	get_tree().change_scene_to_file("uid://bpglkvxcgxpra")
 

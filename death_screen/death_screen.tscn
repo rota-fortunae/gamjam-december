@@ -7,6 +7,7 @@
 [ext_resource type="Texture2D" uid="uid://u4nguiyp5evv" path="res://assets/death_screen/dr house0001.png" id="5_t5swc"]
 [ext_resource type="Texture2D" uid="uid://bfcx70puxh4tl" path="res://assets/death_screen/retrynow0000.png" id="6_ctd1k"]
 [ext_resource type="Texture2D" uid="uid://x3e7nj8u6y6" path="res://assets/death_screen/retrynow0001.png" id="7_0pbxy"]
+[ext_resource type="FontFile" uid="uid://cbiau8gorbo6" path="res://assets/death_screen/number.png" id="8_ombkd"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_2gksf"]
 animations = [{
@@ -90,6 +91,14 @@ offset_top = 228.0
 offset_right = 277.0
 offset_bottom = 292.0
 texture_normal = SubResource("GradientTexture2D_s3166")
+
+[node name="KillCount" type="Label" parent="." unique_id=203180053]
+layout_mode = 0
+offset_left = 144.0
+offset_top = 51.0
+offset_right = 251.0
+offset_bottom = 74.0
+theme_override_fonts/font = ExtResource("8_ombkd")
 
 [connection signal="pressed" from="MenuButton" to="." method="_on_menu_button_pressed"]
 [connection signal="pressed" from="RestartButton" to="." method="_on_restart_button_pressed"]
