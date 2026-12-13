@@ -1,0 +1,62 @@
+[gd_scene format=3 uid="uid://bj1f87vgl4p6h"]
+
+[ext_resource type="Script" uid="uid://c5ralmupoc7kn" path="res://death_screen/death_screen.gd" id="1_s3166"]
+
+[sub_resource type="Gradient" id="Gradient_nk1bp"]
+colors = PackedColorArray(0.49411765, 0, 0, 1, 1, 0.4117647, 1, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_aam3l"]
+gradient = SubResource("Gradient_nk1bp")
+fill_from = Vector2(0.17521368, 0.8440171)
+
+[sub_resource type="Gradient" id="Gradient_03nxu"]
+offsets = PackedFloat32Array(0.0074850298, 0.99850297)
+colors = PackedColorArray(0.104597606, 0.38494, 0.37493235, 1, 0.68050814, 0.75037646, 0.97039527, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_s3166"]
+gradient = SubResource("Gradient_03nxu")
+fill_from = Vector2(0.21153846, 0.76495725)
+
+[node name="DeathScreen" type="Control" unique_id=334425302]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_s3166")
+
+[node name="Label" type="Label" parent="." unique_id=539184363]
+layout_mode = 0
+offset_left = 164.0
+offset_top = 105.0
+offset_right = 265.0
+offset_bottom = 232.0
+text = "u ded lmao
+
+<-- goe home
+
+retry ->"
+
+[node name="MenuButton" type="TextureButton" parent="." unique_id=1480548334]
+layout_mode = 0
+offset_left = 45.0
+offset_top = 152.0
+offset_right = 109.0
+offset_bottom = 216.0
+texture_normal = SubResource("GradientTexture2D_aam3l")
+
+[node name="RestartButton" type="TextureButton" parent="." unique_id=2093223422]
+layout_mode = 0
+offset_left = 254.0
+offset_top = 209.0
+offset_right = 318.0
+offset_bottom = 273.0
+texture_normal = SubResource("GradientTexture2D_s3166")
+
+[node name="Score" type="Label" parent="." unique_id=1952132415]
+layout_mode = 0
+offset_left = 53.0
+offset_top = 58.0
+offset_right = 203.0
+offset_bottom = 81.0
+text = "u killed XX enemies"
+
+[connection signal="pressed" from="MenuButton" to="." method="_on_menu_button_pressed"]
+[connection signal="pressed" from="RestartButton" to="." method="_on_restart_button_pressed"]

@@ -1,0 +1,12 @@
+extends Control
+
+func _ready() -> void:
+	GameState.health = 100
+	GameState.enemies = []
+	GameState.lowest_enemy = null
+
+func _on_menu_button_pressed() -> void:
+	get_tree().change_scene_to_file("uid://8qm8secghni3")
+
+func _on_restart_button_pressed() -> void:
+	get_tree().change_scene_to_file("uid://bpglkvxcgxpra")

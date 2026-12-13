@@ -67,7 +67,7 @@ func _process(_delta: float) -> void:
 	for action: String in key_nodes:
 		var nodes: Array = key_nodes[action]
 		if Input.is_action_just_pressed(action):
-			#SFX.play_random([SFX.Id.KEY_PRESS1, SFX.Id.KEY_PRESS2])
+			SFX.play_random([SFX.Id.KEY_PRESS1, SFX.Id.KEY_PRESS2])
 			_set_textures(nodes, TEXTURE_CLICKED)
 		if Input.is_action_just_released(action):
 			_set_textures(nodes, TEXTURE_NORMAL)
@@ -85,5 +85,5 @@ func _set_textures(nodes: Array, tex: Texture2D) -> void:
 #func spawn_bullet(key_position: Vector2) -> void:
 #	var bullet = BULLET.instantiate()
 #	bullet.position = key_position
-#	bullet.target = Gamestate.lowest_enemy
+#	bullet.target = GameState.lowest_enemy
 #	BULLETS.add_child(bullet)

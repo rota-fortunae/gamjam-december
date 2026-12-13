@@ -1,4 +1,9 @@
 Label
+Control
+TextureButton
+TextureRect
+Button
+HSlider
 CollisionShape2D
 ShapeCast2D
 Area2D
@@ -7,8 +12,3 @@ Node2D
 Node
 AnimationTree
 VisibleOnScreenEnabler2D
-RigidBody2D
-CharacterBody2D
-Sprite2D
-Camera2D
-Timer

@@ -15,9 +15,9 @@ func _ready() -> void:
 func _physics_process(delta: float) -> void:
 	if target != null:
 		position.direction_to(target.position)
-		linear_velocity = position.direction_to(target.position) * Gamestate.BULLET_SPEED 
+		linear_velocity = position.direction_to(target.position) * GameState.BULLET_SPEED 
 	if linear_velocity == Vector2(0,0): 
-		linear_velocity = Vector2(0,-1) * Gamestate.BULLET_SPEED
+		linear_velocity = Vector2(0,-1) * GameState.BULLET_SPEED
 	$Node2D.rotation += 20*delta*rotation_direction
 	
 

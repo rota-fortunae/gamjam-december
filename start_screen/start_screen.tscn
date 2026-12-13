@@ -1,0 +1,49 @@
+[gd_scene format=3 uid="uid://8qm8secghni3"]
+
+[ext_resource type="Script" uid="uid://boayo8ju1w5dp" path="res://start_screen/start_screen.gd" id="1_rs4r3"]
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_8bm5k"]
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_s75lj"]
+width = 200
+height = 100
+noise = SubResource("FastNoiseLite_8bm5k")
+
+[node name="StartScreen" type="Node2D" unique_id=2093755734]
+script = ExtResource("1_rs4r3")
+
+[node name="StartButton" type="TextureButton" parent="." unique_id=877197889]
+offset_left = 94.0
+offset_top = 165.0
+offset_right = 294.0
+offset_bottom = 265.0
+texture_normal = SubResource("NoiseTexture2D_s75lj")
+
+[node name="VolumeHSlider" type="HSlider" parent="." unique_id=158105374]
+offset_left = 11.0
+offset_top = 371.0
+offset_right = 389.0
+offset_bottom = 387.0
+max_value = 1.0
+step = 0.05
+value = 0.5
+
+[node name="VolumeLabel" type="Label" parent="." unique_id=348316382]
+offset_left = 25.0
+offset_top = 344.0
+offset_right = 84.0
+offset_bottom = 367.0
+text = "Volume"
+
+[node name="Label" type="Label" parent="." unique_id=2049413668]
+offset_left = 125.0
+offset_top = 63.0
+offset_right = 463.0
+offset_bottom = 247.0
+text = "EPIC COOL GAEM
+start buton
+| 
+V"
+
+[connection signal="pressed" from="StartButton" to="." method="_on_start_button_pressed"]
+[connection signal="value_changed" from="VolumeHSlider" to="." method="_on_volume_h_slider_value_changed"]
