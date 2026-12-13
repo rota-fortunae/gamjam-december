@@ -17,6 +17,7 @@ script = ExtResource("1_rs4r3")
 
 [node name="Background" parent="." unique_id=1147713050 instance=ExtResource("2_8bm5k")]
 position = Vector2(200, 200)
+metadata/_edit_lock_ = true
 
 [node name="StartButton" type="TextureButton" parent="." unique_id=877197889]
 layout_mode = 0

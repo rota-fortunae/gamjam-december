@@ -46,3 +46,10 @@ func spawn_bullet(word) -> void:
 	bullet.text = word
 	bullet.target = GameState.lowest_enemy
 	BULLETS.add_child(bullet)
+
+func take_damage() -> void:
+	SFX.play_random([SFX.Id.EXPLOSION1, SFX.Id.EXPLOSION2, SFX.Id.EXPLOSION3, SFX.Id.EXPLOSION4, SFX.Id.EXPLOSION5, SFX.Id.EXPLOSION6, SFX.Id.EXPLOSION7, SFX.Id.FUN_EXPLOSION])
+	$Camera.shake_camera()
+	$DamageGradient.visible = true
+	await get_tree().create_timer(0.07).timeout
+	$DamageGradient.visible = false

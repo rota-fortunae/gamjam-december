@@ -23,6 +23,9 @@ layout_mode = 3
 anchors_preset = 0
 script = ExtResource("1_wruv5")
 
+[node name="Background" parent="." unique_id=1147713050 instance=ExtResource("2_vgi6e")]
+position = Vector2(200, 200)
+
 [node name="Label" type="Label" parent="." unique_id=2143071123]
 layout_mode = 0
 offset_right = 258.0
@@ -58,9 +61,6 @@ text = "
 <-- goe home
 
 retry ->"
-
-[node name="Background" parent="." unique_id=1147713050 instance=ExtResource("2_vgi6e")]
-position = Vector2(200, 200)
 
 [connection signal="pressed" from="MenuButton" to="." method="_on_menu_button_pressed"]
 [connection signal="pressed" from="RestartButton" to="." method="_on_restart_button_pressed"]

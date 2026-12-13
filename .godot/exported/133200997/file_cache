@@ -1,0 +1,10 @@
+res://addons/godot_super-wakatime/api_key_prompt.tscn::a6988a5ba43d5aa92a08f216c1db28db::1797081038::res://.godot/exported/133200997/export-cd8705cb5e2533bd79c64579ac674dae-api_key_prompt.scn
+res://addons/godot_super-wakatime/counter.tscn::7f13ad35960e259f6de719f9785ce249::1797081038::res://.godot/exported/133200997/export-4af6c9115c1c285af5925fa1ce6a526e-counter.scn
+res://background/background.tscn::9b068de1a8965148fd3ca421283bdb2a::1797171337::res://.godot/exported/133200997/export-85e5ab846595be4e39d6587a21e5324d-background.scn
+res://bullet/bullet.tscn::46259f42ab5a00840f1a39fcf55665f8::1797163455::res://.godot/exported/133200997/export-b76706a2aa0e739961a1ea57e3b62984-bullet.scn
+res://death_screen/death_screen.tscn::391167c432e5ef4e17aaea58e90d1564::1797172261::res://.godot/exported/133200997/export-8f853378a0458d9cb3268c49ef216bd5-death_screen.scn
+res://enemy/enemy.tscn::e894939eb665f70df52c98c4c8779995::1797169751::res://.godot/exported/133200997/export-7a7ef7eb2aa2d13d5f77526465e49dfc-enemy.scn
+res://globals/sfx/sfx_player.tscn::ba28cb179e17744f508dd84c33e78471::1797163555::res://.godot/exported/133200997/export-ba9f200e89b9702e514c8ccd9d5fd01a-sfx_player.scn
+res://start_screen/start_screen.tscn::ffdd016edf260b27cd4ba916723ba6ea::1797172261::res://.godot/exported/133200997/export-7ba6873f8f092eb8ff387033d14134c8-start_screen.scn
+res://win_screen/win_screen.tscn::59bd471b585659c690afa22d15bb52d3::1797172261::res://.godot/exported/133200997/export-2078ab706bb010dd6f3fbb0e18dcb893-win_screen.scn
+res://main.tscn::6343f1258398fd4798166500415a4cf6::1797173027::res://.godot/exported/133200997/export-3070c538c03ee49b7677ff960a3f5195-main.scn

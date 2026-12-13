@@ -29,6 +29,14 @@ extends Node
 enum Id {
 	KEY_PRESS1,
 	KEY_PRESS2,
+	EXPLOSION1,
+	EXPLOSION2,
+	EXPLOSION3,
+	EXPLOSION4,
+	EXPLOSION5,
+	EXPLOSION6,
+	EXPLOSION7,
+	FUN_EXPLOSION,
 }
 
 const PRINT_DEBUG_MESSAGES: bool = false
@@ -98,7 +106,7 @@ func play(id: Id, loop: bool = false, volume_mod: float = 0.0, pitch_mod: float 
 ## [br]
 ## Returns the newly instantiated [AudioStreamPlayer]
 func play_random(ids: Array[Id] = [], loop: bool = false, volume_mod: float = 0.0, pitch_mod: float = 0.0) -> AudioStreamPlayer:
-	var sound: int = randi_range(0,Id.size() - 1)
+	var sound: int = randi_range(0,ids.size() - 1)
 	var id: Id = ids[sound]
 	var audio_stream_player: AudioStreamPlayer = SFX.play(id, loop, volume_mod, pitch_mod)
 	var keys: Array[String] = []
