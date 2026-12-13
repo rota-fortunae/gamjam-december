@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://8qm8secghni3"]
 
 [ext_resource type="Script" uid="uid://boayo8ju1w5dp" path="res://start_screen/start_screen.gd" id="1_rs4r3"]
+[ext_resource type="PackedScene" uid="uid://cogk2ikvc5iwv" path="res://background/background.tscn" id="2_8bm5k"]
 
 [sub_resource type="FastNoiseLite" id="FastNoiseLite_8bm5k"]
 
@@ -9,10 +10,16 @@ width = 200
 height = 100
 noise = SubResource("FastNoiseLite_8bm5k")
 
-[node name="StartScreen" type="Node2D" unique_id=2093755734]
+[node name="StartScreen" type="Control" unique_id=1974044690]
+layout_mode = 3
+anchors_preset = 0
 script = ExtResource("1_rs4r3")
 
+[node name="Background" parent="." unique_id=1147713050 instance=ExtResource("2_8bm5k")]
+position = Vector2(200, 200)
+
 [node name="StartButton" type="TextureButton" parent="." unique_id=877197889]
+layout_mode = 0
 offset_left = 94.0
 offset_top = 165.0
 offset_right = 294.0
@@ -20,6 +27,7 @@ offset_bottom = 265.0
 texture_normal = SubResource("NoiseTexture2D_s75lj")
 
 [node name="VolumeHSlider" type="HSlider" parent="." unique_id=158105374]
+layout_mode = 0
 offset_left = 11.0
 offset_top = 371.0
 offset_right = 389.0
@@ -29,6 +37,7 @@ step = 0.05
 value = 0.5
 
 [node name="VolumeLabel" type="Label" parent="." unique_id=348316382]
+layout_mode = 0
 offset_left = 25.0
 offset_top = 344.0
 offset_right = 84.0
@@ -36,6 +45,7 @@ offset_bottom = 367.0
 text = "Volume"
 
 [node name="Label" type="Label" parent="." unique_id=2049413668]
+layout_mode = 0
 offset_left = 125.0
 offset_top = 63.0
 offset_right = 463.0

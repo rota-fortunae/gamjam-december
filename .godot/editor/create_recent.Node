@@ -1,5 +1,8 @@
-Label
+ColorRect
+Node2D
 Control
+AnimatedSprite2D
+Label
 TextureButton
 TextureRect
 Button
@@ -8,7 +11,5 @@ CollisionShape2D
 ShapeCast2D
 Area2D
 LineEdit
-Node2D
 Node
 AnimationTree
-VisibleOnScreenEnabler2D

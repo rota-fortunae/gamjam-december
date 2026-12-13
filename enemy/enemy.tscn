@@ -1,7 +1,246 @@
 [gd_scene format=3 uid="uid://baxlf1h8y60x0"]
 
 [ext_resource type="Script" uid="uid://xqrlqhbt4g3u" path="res://enemy/enemy.gd" id="1_2mvqj"]
-[ext_resource type="Texture2D" uid="uid://72v7kh25jchi" path="res://assets/programmer_art/enemy_prog_art.png" id="2_ofsxj"]
+[ext_resource type="Texture2D" uid="uid://ck7n8vpwf28tp" path="res://assets/obstacle/alien/afton1.png" id="2_1bxjs"]
+[ext_resource type="Texture2D" uid="uid://bhswk83itsd1h" path="res://assets/obstacle/alien/afton2.png" id="3_70x6l"]
+[ext_resource type="Texture2D" uid="uid://bxa3efje7e8pg" path="res://assets/obstacle/space junk/box0000.png" id="4_k585h"]
+[ext_resource type="Texture2D" uid="uid://djmgkevb1rdl1" path="res://assets/obstacle/space junk/box0001.png" id="5_vyqw8"]
+[ext_resource type="Texture2D" uid="uid://cltendgvji7ds" path="res://assets/obstacle/pastgames/children0000.png" id="6_ont7t"]
+[ext_resource type="Texture2D" uid="uid://dkhk0nnrwqmy7" path="res://assets/obstacle/pastgames/children0001.png" id="7_k3n84"]
+[ext_resource type="Texture2D" uid="uid://l4ycqnndauad" path="res://assets/obstacle/pastgames/jamegammer10000.png" id="8_uv8bv"]
+[ext_resource type="Texture2D" uid="uid://clta1blcjr3x" path="res://assets/obstacle/pastgames/jamegammer10001.png" id="9_730sd"]
+[ext_resource type="Texture2D" uid="uid://bw56imjggjun" path="res://assets/obstacle/pastgames/jamegammer20000.png" id="10_4mh77"]
+[ext_resource type="Texture2D" uid="uid://t4ccvumvtblu" path="res://assets/obstacle/pastgames/jamegammer20001.png" id="11_q8oin"]
+[ext_resource type="Texture2D" uid="uid://bw2bdcfp0v8yj" path="res://assets/obstacle/pastgames/jamegammer30000.png" id="12_ydqoe"]
+[ext_resource type="Texture2D" uid="uid://dsmgwrmtwolh1" path="res://assets/obstacle/pastgames/jamegammer30001.png" id="13_e3etd"]
+[ext_resource type="Texture2D" uid="uid://b5080liklpnd2" path="res://assets/obstacle/pastgames/karel0000.png" id="14_86ywj"]
+[ext_resource type="Texture2D" uid="uid://6usnsh3ovc0s" path="res://assets/obstacle/pastgames/karel0001.png" id="15_nfqie"]
+[ext_resource type="Texture2D" uid="uid://dedurj2gnwmwk" path="res://assets/obstacle/asteroid/large0000.png" id="16_h2c6r"]
+[ext_resource type="Texture2D" uid="uid://c7bqojns0hu6d" path="res://assets/obstacle/asteroid/large0001.png" id="17_op57s"]
+[ext_resource type="Texture2D" uid="uid://ddia8inwuq8vd" path="res://assets/obstacle/asteroid/medium0000.png" id="18_i64f5"]
+[ext_resource type="Texture2D" uid="uid://cvqwexn8y1cpa" path="res://assets/obstacle/asteroid/medium0001.png" id="19_pmyjl"]
+[ext_resource type="Texture2D" uid="uid://btyira0fh00xq" path="res://assets/obstacle/asteroid/palmpal0000.png" id="20_3pcjh"]
+[ext_resource type="Texture2D" uid="uid://dkgqbx3la82wn" path="res://assets/obstacle/asteroid/palmpal0001.png" id="21_sbqp8"]
+[ext_resource type="Texture2D" uid="uid://cida0e1eqfujr" path="res://assets/obstacle/space junk/idk space stuff is this a probe or smth i got it off google0000.png" id="22_m61sk"]
+[ext_resource type="Texture2D" uid="uid://v7ceijn354s3" path="res://assets/obstacle/space junk/idk space stuff is this a probe or smth i got it off google0001.png" id="23_tea62"]
+[ext_resource type="Texture2D" uid="uid://b6kiwovu8rr6j" path="res://assets/obstacle/alien/rocket10000.png" id="24_6ev1e"]
+[ext_resource type="Texture2D" uid="uid://cue55fgi8e815" path="res://assets/obstacle/alien/rocket10001.png" id="25_jhf27"]
+[ext_resource type="Texture2D" uid="uid://lqnebt8n5bvi" path="res://assets/obstacle/space junk/satellite0000.png" id="26_ud61l"]
+[ext_resource type="Texture2D" uid="uid://bfmcfpqdvdor4" path="res://assets/obstacle/space junk/satellite0001.png" id="27_n4jkr"]
+[ext_resource type="Texture2D" uid="uid://biipishxs1fhs" path="res://assets/obstacle/alien/ship20000.png" id="28_ispbg"]
+[ext_resource type="Texture2D" uid="uid://idx0ftnh38r4" path="res://assets/obstacle/alien/ship20001.png" id="29_mq6bd"]
+[ext_resource type="Texture2D" uid="uid://cm4xsocnv50ge" path="res://assets/obstacle/asteroid/small0000.png" id="30_qvnj8"]
+[ext_resource type="Texture2D" uid="uid://dxe1wsegmabjg" path="res://assets/obstacle/asteroid/small0001.png" id="31_vsr3o"]
+[ext_resource type="Texture2D" uid="uid://dmdyklco3ouqy" path="res://assets/obstacle/pastgames/towerglasser0000.png" id="32_so8oh"]
+[ext_resource type="Texture2D" uid="uid://c1afiplfm3ll4" path="res://assets/obstacle/pastgames/towerglasser0001.png" id="33_64lv0"]
+[ext_resource type="Script" uid="uid://dvlkf2mga8t8f" path="res://enemy/sprite.gd" id="34_4njr2"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vlyoc"]
+atlas = ExtResource("2_1bxjs")
+region = Rect2(0, 0, 80, 80)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_51aa2"]
+atlas = ExtResource("3_70x6l")
+region = Rect2(0, 0, 80, 80)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_homwo"]
+atlas = ExtResource("16_h2c6r")
+region = Rect2(0, 0, 50, 50)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_daaa5"]
+atlas = ExtResource("24_6ev1e")
+region = Rect2(0, 0, 50, 50)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5w42r"]
+atlas = ExtResource("25_jhf27")
+region = Rect2(0, 0, 50, 50)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_e0va5"]
+atlas = ExtResource("28_ispbg")
+region = Rect2(0, 0, 80, 80)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pnotr"]
+atlas = ExtResource("29_mq6bd")
+region = Rect2(0, 0, 80, 80)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_nh68v"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vlyoc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_51aa2")
+}],
+"loop": 1,
+"name": &"afton",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4_k585h")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_vyqw8")
+}],
+"loop": 1,
+"name": &"box",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("6_ont7t")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_k3n84")
+}],
+"loop": 1,
+"name": &"children",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("8_uv8bv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_730sd")
+}],
+"loop": 1,
+"name": &"jamegamer1",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("10_4mh77")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_q8oin")
+}],
+"loop": 1,
+"name": &"jamegamer2",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("12_ydqoe")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_e3etd")
+}],
+"loop": 1,
+"name": &"jamegamer3",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("14_86ywj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_nfqie")
+}],
+"loop": 1,
+"name": &"karel",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_homwo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_op57s")
+}],
+"loop": 1,
+"name": &"large",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("18_i64f5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_pmyjl")
+}],
+"loop": 1,
+"name": &"medium",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("20_3pcjh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_sbqp8")
+}],
+"loop": 1,
+"name": &"palmpal",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("22_m61sk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_tea62")
+}],
+"loop": 1,
+"name": &"probe",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_daaa5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5w42r")
+}],
+"loop": 1,
+"name": &"rocket",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("26_ud61l")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_n4jkr")
+}],
+"loop": 1,
+"name": &"satellite",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_e0va5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pnotr")
+}],
+"loop": 1,
+"name": &"ship",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("30_qvnj8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_vsr3o")
+}],
+"loop": 1,
+"name": &"small",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("32_so8oh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_64lv0")
+}],
+"loop": 1,
+"name": &"towerglasser",
+"speed": 5.0
+}]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ofsxj"]
 size = Vector2(16, 16)
@@ -9,8 +248,10 @@ size = Vector2(16, 16)
 [node name="Enemy" type="Area2D" unique_id=1756047463]
 script = ExtResource("1_2mvqj")
 
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1786556506]
-texture = ExtResource("2_ofsxj")
+[node name="Sprite" type="AnimatedSprite2D" parent="." unique_id=578899592]
+sprite_frames = SubResource("SpriteFrames_nh68v")
+animation = &"satellite"
+script = ExtResource("34_4njr2")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=572018464]
 shape = SubResource("RectangleShape2D_ofsxj")
