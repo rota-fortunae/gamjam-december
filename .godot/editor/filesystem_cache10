@@ -1,5 +1,5 @@
 6d3b77f294a95ad2bb592a87da89201d
-::res://::1797175153
+::res://::1797175919
 area_2d.gd::GDScript::2921268087747154688::1797163455::0::1::::hitbox<>Area2D<><>0<>0<><>::
 background.gdshader::Shader::3834048401084448430::1797173943::0::1::::<><><>0<>0<><>::
 export_presets.cfg::TextFile::-1::1797173104::0::1::::<><><>0<>0<><>::
@@ -7,8 +7,9 @@ gambling.txt::TextFile::-1::1797163455::0::1::::<><><>0<>0<><>::
 keyboard.gd::GDScript::6985601372149086353::1797164198::0::1::::<>Node2D<><>0<>0<><>::
 line_edit.gd::GDScript::6424046133723324563::1797163455::0::1::::<>LineEdit<><>0<>0<><>::
 main.gd::GDScript::6563083606324126066::1797175153::0::1::::<>Node<><>0<>0<><>::
-main.tscn::PackedScene::3452326488268090902::1797174778::0::1::::<><><>0<>0<><>::uid://c1r25c37t25o::::res://assets/keyboard.png<>uid://cogk2ikvc5iwv::::res://background/background.tscn<>uid://c0rha7revbh67::::res://main.gd<>uid://c6r43mdfcvif6::::res://keyboard.gd<>uid://dr1eo67wicxlo::::res://camera_2d.gd<>uid://cxr4dpb3ded8v::::res://line_edit.gd<>uid://bhvc4gsrstlsy::::res://area_2d.gd
+main.tscn::PackedScene::3452326488268090902::1797175829::0::1::::<><><>0<>0<><>::uid://c1r25c37t25o::::res://assets/keyboard.png<>uid://cogk2ikvc5iwv::::res://background/background.tscn<>uid://c0rha7revbh67::::res://main.gd<>uid://c6r43mdfcvif6::::res://keyboard.gd<>uid://dr1eo67wicxlo::::res://camera_2d.gd<>uid://cxr4dpb3ded8v::::res://line_edit.gd<>uid://bhvc4gsrstlsy::::res://area_2d.gd<>uid://b0i6ijb3pwy0r::::res://theme.tres
 camera_2d.gd::GDScript::8406415762285113648::1797172875::0::1::::<>Camera2D<><>0<>0<><>::
+theme.tres::Theme::4159553785351474339::1797175919::0::1::::<><><>0<>0<><>::uid://c3w4y4pvj7rkd::::res://assets/e.png
 ::res://addons/::1797081038
 ::res://addons/godot_super-wakatime/::1797081038
 api_key_prompt.tscn::PackedScene::3919262858641749045::1797081038::0::1::::<><><>0<>0<><>::
@@ -17,7 +18,7 @@ godot_super-wakatime.gd::GDScript::6277149880384411866::1797081038::0::1::::<>Ed
 plugin.cfg::TextFile::-1::1797081038::0::1::::<><><>0<>0<><>::
 README.md::TextFile::-1::1797081038::0::1::::<><><>0<>0<><>::
 utils.gd::GDScript::5251015809120159908::1797081038::0::1::::<>RefCounted<><>0<>0<><>::
-::res://assets/::1797175707
+::res://assets/::1797175710
 e.png::CompressedTexture2D::6785350499001037963::1797175707::1797175710::1::::<><><>0<>0<>1fd7cbcad3cc12c68004570382dd8445<>res://.godot/imported/e.png-39cb7266ff5dec87a3ab609ccc512481.ctex::
 keyboard.png::CompressedTexture2D::195133494299927822::1797081038::1797081038::1::::<><><>0<>0<>79089db29452bcd366f0b888daa6a0b4<>res://.godot/imported/keyboard.png-2771f8875f06b8814b16eba3fc311cef.ctex::
 keyboard_clicked.png::CompressedTexture2D::5879934702808819951::1797081038::1797081038::1::::<><><>0<>0<>0b884092e7e110064a2173d6515f60d4<>res://.godot/imported/keyboard_clicked.png-ba651f5325db9c1374ef4959cbaf1289.ctex::
@@ -64,12 +65,15 @@ bullet.png::CompressedTexture2D::779630704310675295::1797108060::1797108060::1::
 enemy_prog_art.png::CompressedTexture2D::2303113935344037830::1797108060::1797108060::1::::<><><>0<>0<>e37d0bebf01b741683ac75fdc44679ba<>res://.godot/imported/enemy_prog_art.png-2c5e1881ecaebc51a84f857f83f84e18.ctex::
 icon.svg::CompressedTexture2D::6849155634158121051::1797081038::1797110233::1::::<><><>0<>0<>049df8c05f8f85f094693e4a7d7f60f2<>res://.godot/imported/icon.svg-50af594db9ccbf95ca126c9bfc9bb652.ctex::
 ::res://assets/sound/::1797163465
-::res://assets/sound/sfx/::1797175000
+::res://assets/sound/sfx/::1797176130
+button_click.mp3::AudioStreamMP3::241377152308389244::1788812379::1797176151::1::::<><><>0<>0<>457c8f6195a4b7671d7972b750bfcc9a<>res://.godot/imported/button_click.mp3-c6b5f7219ffa2c4365514de6ba851431.mp3str::
+button_hover.wav::AudioStreamWAV::6529004184345863059::1788812379::1797176151::1::::<><><>0<>0<>9f0e978614d2dea7c14fe608169f6ed7<>res://.godot/imported/button_hover.wav-e77637a0fbe692473bacbb3c417ea604.sample::
 key_press1.mp3::AudioStreamMP3::6359990555342346639::1797112002::1797112032::1::::<><><>0<>0<>c044b8900e7b1fd7c6ad498b17d711a8<>res://.godot/imported/key_press1.mp3-8505f4b89e71680c14d60ec923588678.mp3str::
 key_press2.mp3::AudioStreamMP3::6690997189421464021::1797112030::1797112032::1::::<><><>0<>0<>4e12b878b81268e21111610cb2c303c5<>res://.godot/imported/key_press2.mp3-16a5d197481e4cabc98fe6ae865f67d7.mp3str::
 sad_trumpet.mp3::AudioStreamMP3::1102427676891868658::1797174888::1797174920::1::::<><><>0<>0<>e0998f1d80409c31fed3e79191b24afa<>res://.godot/imported/sad_trumpet.mp3-7c6bda730d772e3fa77ca14061b3be70.mp3str::
 yay.mp3::AudioStreamMP3::5237717220206761295::1797174991::1797175000::1::::<><><>0<>0<>c49ea06deeaedd54e512f5093a1269ac<>res://.godot/imported/yay.mp3-bf2e454951326f13cc0fd1ad904fe545.mp3str::
-::res://assets/sound/sfx/explosions/::1797174472
+::res://assets/sound/sfx/explosions/::1797176117
+button_hover copy.wav::AudioStreamWAV::8390354069171667673::1797176116::1797176117::1::::<><><>0<>0<>a0212b472a41470c4ca79f69b49e2dd8<>res://.godot/imported/button_hover copy.wav-86717b0e42829332c667834f3bca6a34.sample::
 explosion1.wav::AudioStreamWAV::656979933804333150::1326683740::1797174472::1::::<><><>0<>0<>8608709c395c35c2785b6de0d887332b<>res://.godot/imported/explosion1.wav-9362d495612989b435f3f7d29dce9433.sample::
 explosion2.wav::AudioStreamWAV::7997292497328249008::1326683740::1797174472::1::::<><><>0<>0<>faa4531a72d1642932a0efb4f0b763be<>res://.godot/imported/explosion2.wav-6d65121b15c02023c65f6a143df6ec29.sample::
 explosion3.wav::AudioStreamWAV::5201100388208525080::1326683740::1797174472::1::::<><><>0<>0<>edf3c789f539e47e10e2cf69a080773d<>res://.godot/imported/explosion3.wav-11f8030ac3e34c89f20e90991ad5989b.sample::
@@ -102,9 +106,9 @@ id_settings.gd::GDScript::60814868423853660::1789899793::0::1::::SfxSettings<>Re
 sfx_player.gd::GDScript::5272635543571758594::1797175006::0::1::::<>Node<><>0<>0<><>::
 sfx_player.tscn::PackedScene::9009258606780316312::1797175163::0::1::::<><><>0<>0<><>::uid://chedsi3v4he3s::::res://globals/sfx/sfx_player.gd<>uid://4pu2p7wrdqi::::res://globals/sfx/id_settings.gd<>uid://cwu3d6hnxetcp::::res://assets/sound/sfx/key_press1.mp3<>uid://c2lf0msnswm26::::res://assets/sound/sfx/key_press2.mp3<>uid://jmimmh66ow5k::::res://assets/sound/sfx/explosions/explosion1.wav<>uid://dl67iekei224s::::res://assets/sound/sfx/explosions/explosion2.wav<>uid://cgdpmmhe3pkwm::::res://assets/sound/sfx/explosions/explosion3.wav<>uid://ojxsxhgdj6fo::::res://assets/sound/sfx/explosions/explosion4.wav<>uid://dxmteyk7sd33t::::res://assets/sound/sfx/explosions/explosion5.wav<>uid://cqk8rds1p86xn::::res://assets/sound/sfx/explosions/explosion6.wav<>uid://dihihypjy0y6m::::res://assets/sound/sfx/explosions/explosion7.wav<>uid://cbhpmxeglf78h::::res://assets/sound/sfx/explosions/fun_explosion.mp3<>uid://cgvgo4uwj0jl4::::res://assets/sound/sfx/yay.mp3<>uid://pya28ehpqs4a::::res://assets/sound/sfx/sad_trumpet.mp3
 stream_player_settings.gd::GDScript::4643747448705122248::1789898063::0::1::::<>Node<><>0<>0<><>::
-::res://start_screen/::1797175646
-start_screen.gd::GDScript::3370548451684765309::1797169761::0::1::::<>Control<><>0<>0<><>::
-start_screen.tscn::PackedScene::2350050370930783800::1797175646::0::1::::<><><>0<>0<><>::uid://boayo8ju1w5dp::::res://start_screen/start_screen.gd<>uid://cogk2ikvc5iwv::::res://background/background.tscn<>uid://5km3defujh3r::::res://assets/start_screen/start0000.png<>uid://cv5kxnkpwjpfk::::res://assets/start_screen/start0001.png<>uid://c4p6c8gtwyxcx::::res://assets/start_screen/button0000.png<>uid://cxkdl3u2h6mu3::::res://assets/start_screen/button0001.png
+::res://start_screen/::1797176003
+start_screen.gd::GDScript::3370548451684765309::1797175991::0::1::::<>Control<><>0<>0<><>::
+start_screen.tscn::PackedScene::2350050370930783800::1797176003::0::1::::<><><>0<>0<><>::uid://boayo8ju1w5dp::::res://start_screen/start_screen.gd<>uid://cogk2ikvc5iwv::::res://background/background.tscn<>uid://5km3defujh3r::::res://assets/start_screen/start0000.png<>uid://cv5kxnkpwjpfk::::res://assets/start_screen/start0001.png<>uid://c4p6c8gtwyxcx::::res://assets/start_screen/button0000.png<>uid://cxkdl3u2h6mu3::::res://assets/start_screen/button0001.png<>uid://b0i6ijb3pwy0r::::res://theme.tres
 ::res://win_screen/::1797172261
 win_screen.gd::GDScript::2664711696196411615::1797168202::0::1::::<>Control<><>0<>0<><>::
 win_screen.tscn::PackedScene::8889047917537733277::1797172261::0::1::::<><><>0<>0<><>::uid://bd72oavygow1d::::res://win_screen/win_screen.gd<>uid://cogk2ikvc5iwv::::res://background/background.tscn

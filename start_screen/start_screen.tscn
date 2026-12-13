@@ -7,6 +7,8 @@
 [ext_resource type="Texture2D" uid="uid://c4p6c8gtwyxcx" path="res://assets/start_screen/button0000.png" id="5_30j53"]
 [ext_resource type="Texture2D" uid="uid://cxkdl3u2h6mu3" path="res://assets/start_screen/button0001.png" id="6_mja4r"]
 [ext_resource type="Theme" uid="uid://b0i6ijb3pwy0r" path="res://theme.tres" id="7_5hd7j"]
+[ext_resource type="AudioStream" uid="uid://c0ax0liew43cx" path="res://assets/sound/sfx/button_hover.wav" id="8_mja4r"]
+[ext_resource type="AudioStream" uid="uid://do6pgculadb5" path="res://assets/sound/sfx/button_click.mp3" id="9_a1tsa"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_a1tsa"]
 atlas = ExtResource("3_5vdfa")
@@ -57,7 +59,6 @@ script = ExtResource("1_rs4r3")
 
 [node name="Background" parent="." unique_id=1147713050 instance=ExtResource("2_8bm5k")]
 position = Vector2(200, 200)
-metadata/_edit_lock_ = true
 
 [node name="Text" type="AnimatedSprite2D" parent="." unique_id=1465208337]
 position = Vector2(200.50002, 199.99998)
@@ -81,12 +82,26 @@ max_value = 1.0
 step = 0.05
 value = 0.5
 
-[node name="Button" type="Button" parent="." unique_id=1953398779]
+[node name="StartButton" type="Button" parent="." unique_id=1953398779]
 layout_mode = 0
 offset_left = 174.0
 offset_top = 95.0
 offset_right = 299.0
 offset_bottom = 159.0
+theme_override_sounds/hover_sound = ExtResource("8_mja4r")
+theme_override_sounds/pressed_sound = ExtResource("9_a1tsa")
+theme_override_styles/normal = SubResource("StyleBoxEmpty_agb75")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_5hd7j")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_5vdfa")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_mja4r")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_30j53")
+
+[node name="ExplosionButton" type="Button" parent="." unique_id=521545639]
+layout_mode = 0
+offset_left = 22.0
+offset_top = 207.0
+offset_right = 147.0
+offset_bottom = 327.0
 theme_override_styles/normal = SubResource("StyleBoxEmpty_agb75")
 theme_override_styles/pressed = SubResource("StyleBoxEmpty_5hd7j")
 theme_override_styles/hover = SubResource("StyleBoxEmpty_5vdfa")
@@ -94,3 +109,5 @@ theme_override_styles/disabled = SubResource("StyleBoxEmpty_mja4r")
 theme_override_styles/focus = SubResource("StyleBoxEmpty_30j53")
 
 [connection signal="value_changed" from="VolumeHSlider" to="." method="_on_volume_h_slider_value_changed"]
+[connection signal="pressed" from="StartButton" to="." method="_on_start_button_pressed"]
+[connection signal="pressed" from="ExplosionButton" to="." method="_on_explosion_button_pressed"]

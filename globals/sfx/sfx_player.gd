@@ -39,6 +39,8 @@ enum Id {
 	FUN_EXPLOSION,
 	SAD_TRUMPET,
 	YAY,
+	BUTTON_HOVER,
+	BUTTON_PRESS,
 }
 
 const PRINT_DEBUG_MESSAGES: bool = false
