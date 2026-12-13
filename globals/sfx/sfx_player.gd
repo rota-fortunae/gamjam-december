@@ -37,6 +37,8 @@ enum Id {
 	EXPLOSION6,
 	EXPLOSION7,
 	FUN_EXPLOSION,
+	SAD_TRUMPET,
+	YAY,
 }
 
 const PRINT_DEBUG_MESSAGES: bool = false

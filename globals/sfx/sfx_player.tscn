@@ -12,6 +12,8 @@
 [ext_resource type="AudioStream" uid="uid://cqk8rds1p86xn" path="res://assets/sound/sfx/explosions/explosion6.wav" id="10_05bmg"]
 [ext_resource type="AudioStream" uid="uid://dihihypjy0y6m" path="res://assets/sound/sfx/explosions/explosion7.wav" id="11_1nyj7"]
 [ext_resource type="AudioStream" uid="uid://cbhpmxeglf78h" path="res://assets/sound/sfx/explosions/fun_explosion.mp3" id="12_c704v"]
+[ext_resource type="AudioStream" uid="uid://cgvgo4uwj0jl4" path="res://assets/sound/sfx/yay.mp3" id="13_w1kx6"]
+[ext_resource type="AudioStream" uid="uid://pya28ehpqs4a" path="res://assets/sound/sfx/sad_trumpet.mp3" id="14_itals"]
 
 [sub_resource type="Resource" id="Resource_5vw27"]
 script = ExtResource("2_e4rca")
@@ -76,6 +78,16 @@ script = ExtResource("2_e4rca")
 stream = ExtResource("12_c704v")
 metadata/_custom_type_script = "uid://4pu2p7wrdqi"
 
+[sub_resource type="Resource" id="Resource_itals"]
+script = ExtResource("2_e4rca")
+stream = ExtResource("13_w1kx6")
+metadata/_custom_type_script = "uid://4pu2p7wrdqi"
+
+[sub_resource type="Resource" id="Resource_4buoc"]
+script = ExtResource("2_e4rca")
+stream = ExtResource("14_itals")
+metadata/_custom_type_script = "uid://4pu2p7wrdqi"
+
 [node name="SfxPlayer" type="Node" unique_id=1790965844]
 process_mode = 3
 script = ExtResource("1_blmy5")
@@ -89,5 +101,7 @@ id_to_setting = Dictionary[int, ExtResource("2_e4rca")]({
 6: SubResource("Resource_dg77c"),
 7: SubResource("Resource_ycdy4"),
 8: SubResource("Resource_w48qg"),
-9: SubResource("Resource_vivmo")
+9: SubResource("Resource_vivmo"),
+10: SubResource("Resource_4buoc"),
+11: SubResource("Resource_itals")
 })
