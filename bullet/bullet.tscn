@@ -10,6 +10,7 @@ size = Vector2(9, 14)
 script = ExtResource("1_6wip1")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=738957816]
+visible = false
 texture = ExtResource("1_k2aps")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1556399097]
@@ -18,5 +19,24 @@ shape = SubResource("RectangleShape2D_6wip1")
 
 [node name="VisibleOnScreenEnabler2D" type="VisibleOnScreenEnabler2D" parent="." unique_id=1764635147]
 rect = Rect2(-6, -8, 11, 16)
+
+[node name="Node2D" type="Node2D" parent="." unique_id=942375232]
+
+[node name="Label" type="Label" parent="Node2D" unique_id=299729378]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -32.0
+offset_top = -11.5
+offset_right = 32.0
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(1, 0.5568628, 0.5019608, 1)
+text = "jaspersdffff"
+horizontal_alignment = 1
+vertical_alignment = 1
 
 [connection signal="screen_exited" from="VisibleOnScreenEnabler2D" to="." method="_on_visible_on_screen_enabler_2d_screen_exited"]

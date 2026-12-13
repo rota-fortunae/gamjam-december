@@ -429,4 +429,11 @@ position = Vector2(400, 200)
 
 [node name="Bullets" type="Node" parent="." unique_id=2001844836]
 
+[node name="Label" type="Label" parent="." unique_id=381787281]
+offset_left = 236.0
+offset_top = 22.0
+offset_right = 416.0
+offset_bottom = 45.0
+text = "this should be replaced"
+
 [connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
